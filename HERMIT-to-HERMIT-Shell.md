@@ -11,7 +11,7 @@
 
 HERMIT Type | HERMIT-shell Type | Notes
 ----------- | ----------------- | -----
-`RhsOfName`                 |             |
+`RhsOfName`                 |  `Name`      |
 `TransformH :: * -> * -> *` | `Transform` |
 `LCoreTC`                   |             |
 `LocalPathH`                | `LocalPath` |
