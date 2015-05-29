@@ -25,4 +25,13 @@ You can use
 
 to get a shell that runs the correct version of hermit-shell.
 
+To run
+
+````
+> cd examples/fib
+> hermit-shell Fib.hs 
+[...]
+HERMIT> display
+````
+
 
