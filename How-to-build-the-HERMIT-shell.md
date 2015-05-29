@@ -2,6 +2,7 @@ In a single directory, check out:
 
 
 ````
+> cabal update # Make sure dependencies are up to date
 > git checkout  git@github.com:ku-fpg/kure.git
 > git checkout  git@github.com:ku-fpg/remote-json.git
 > git checkout  git@github.com:ku-fpg/hermit.git
