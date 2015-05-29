@@ -1,10 +1,17 @@
+#### Symbols
 
+| | Meaning |
+|-----|----|
+| :microphone:       | implemented in server |
+| :speaker:          | implemented in client | 
+| :left_right_arrow: | tested by hand, front to back, implies :microphone: & :speaker: |
+| :white_check_mark: | In a unit test. The test may or may not run |
 
 #### HERMIT.Dictionary.AlphaConversion
 
 | Name | Type | Done |
 |------|-----:|------|
-| alpha              | RewriteH LCore | :white_check_mark: |
+| alpha              | RewriteH LCore | 
 | alpha-lam          | String -> RewriteH LCore	|
 | alpha-lam          | RewriteH LCore |
 | alpha-case-binder  | String -> RewriteH LCore |
@@ -21,7 +28,7 @@
 
 | Name | Type | Done |
 |------|-----:|------|
-| rhs-of | RhsOfName -> TransformH LCoreTC LocalPathH | :white_check_mark: |
+| rhs-of | RhsOfName -> TransformH LCoreTC LocalPathH | :left_right_arrow: |
 | ... | ... | |
 
 Command/Type | HERMIT location | HERMIT-shell equivalent | HERMIT-shell location | Notes
