@@ -18,17 +18,17 @@ externals =
 
 ### Transfer the command to the correct place in hermit-shell
 
-Transfer the external definitions, adding an `External` instance if needed.
+Transfer the external definitions, adding an `External` instance if needed, **and camel-case the name**.
 
 Example: in HERMIT.Server.Parser.Rewrite, in the hermit-shell repo:
 
 ````haskell
 instance External (RewriteH LCore) where
   parseExternals =
-    [ external "nonrec-to-rec" (promoteBindR nonrecToRecR :: RewriteH LCore)
+    [ external "nonrecToRec" (promoteBindR nonrecToRecR :: RewriteH LCore)
         [ "Convert a non-recursive binding into a recursive binding group with a single definition."
         , "NonRec v e ==> Rec [Def v e]" ]                           .+ Shallow
-    , external "rec-to-nonrec" (promoteBindR recToNonrecR :: RewriteH LCore)
+    , external "recToNonrec" (promoteBindR recToNonrecR :: RewriteH LCore)
         [ "Convert a singleton recursive binding into a non-recursive binding group."
         , "Rec [Def v e] ==> NonRec v e,  (v not free in e)" ]
     ]
@@ -53,7 +53,7 @@ nonrecToRec = Transform $ method "nonrecToRec" []
 -- | Convert a singleton recursive binding into a non-recursive binding group.
 --   Rec [Def v e] ==> NonRec v e,  (v not free in e)
 recToNonrec :: Rewrite Core
-recToNonrec = Transform $ method "rec-to-nonrec" []
+recToNonrec = Transform $ method "recToNonrec" []
 ````
 
  * `Transform` is the generalization of `Rewrite`, hence the `Transform` constructor.
