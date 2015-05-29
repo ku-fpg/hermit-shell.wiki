@@ -1,4 +1,5 @@
 
+
 #### HERMIT.Dictionary.AlphaConversion
 
 | Name | Type | Done |
@@ -16,6 +17,12 @@
 | alpha-top          | RewriteH LCore |
 | unshadow           | RewriteH LCore |
 
+#### HERMIT.Dictionary.Navigation
+
+| Name | Type | Done |
+|------|-----:|------|
+| rhs-of | RhsOfName -> TransformH LCoreTC LocalPathH | :white_check_mark: |
+| ... | ... | |
 
 Command/Type | HERMIT location | HERMIT-shell equivalent | HERMIT-shell location | Notes
 ------------ | --------------- | ----------------------- | --------------------- | -----
