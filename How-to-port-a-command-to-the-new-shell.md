@@ -7,15 +7,15 @@ You can get a complete listing of supported commands direct from the server.
 > hermit-shell Fib.hs
 [Lots of text]
 HERMIT> bnf 
-type Shell () where
-  display ::                      Shell ()
-  rewrite :: Rewrite LCore ->     Shell ()
-  rewrite :: Rewrite LCoreTC ->   Shell ()
-  ...
+{- Shell () -}
+display ::                      Shell ()
+rewrite :: Rewrite LCore ->     Shell ()
+rewrite :: Rewrite LCoreTC ->   Shell ()
+...
 
-type Rewrite LCore where
-  anyCall :: Rewrite LCore ->     Rewrite LCore
-  ... 
+{- Rewrite LCore -}
+anyCall :: Rewrite LCore ->     Rewrite LCore
+... 
 ...
 ````
 
