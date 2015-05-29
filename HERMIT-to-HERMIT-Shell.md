@@ -1,3 +1,22 @@
+
+#### HERMIT.Dictionary.AlphaConversion
+
+| Name | Type | Done |
+|------|-----:|------|
+| alpha              | RewriteH LCore | :white_check_mark: |
+| alpha-lam          | String -> RewriteH LCore	|
+| alpha-lam          | RewriteH LCore |
+| alpha-case-binder  | String -> RewriteH LCore |
+| alpha-case-binder  | RewriteH LCore |
+| alpha-alt          | RewriteH LCore |
+| alpha-case         | RewriteH LCore |
+| alpha-let          | [String] -> RewriteH LCore |
+| alpha-let          | RewriteH LCore |
+| alpha-top          | [String] -> RewriteH LCore |
+| alpha-top          | RewriteH LCore |
+| unshadow           | RewriteH LCore |
+
+
 Command/Type | HERMIT location | HERMIT-shell equivalent | HERMIT-shell location | Notes
 ------------ | --------------- | ----------------------- | --------------------- | -----
 `example :: Foo` | [`Whatever.API`](link) | `example` | [`Whatever.API`](link) | Miscellanea
