@@ -6,7 +6,7 @@ You can get a complete listing of supported commands direct from the server.
 > cd examples/fib
 > hermit-shell Fib.hs
 [Lots of text]
-> bnf
+HERMIT> bnf
 <Shell> ::= display
         |   ...
 ...
@@ -71,6 +71,24 @@ recToNonrec = Transform $ method "rec-to-nonrec" []
 
  * `Transform` is the generalization of `Rewrite`, hence the `Transform` constructor.
  * `RewriteH` has been simplified to `Rewrite`, for the API.
+
+### Test it
+
+````
+> cabal install
+> cd examples/fib
+> hermit-shell Fib.hs
+[...]
+HERMIT> setPath (rhsOf "fib")
+HERMIT> rewrite (anyTd recToNonRec)
+...
+````
+
+### Notes
+
+ * Sometimes, you need to add a new type. See module HERMIT.API.Types for examples.
+
+
 
 
 
