@@ -17,9 +17,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 `LocalPathH`                | `LocalPath` |
 `RewriteH`                  | `Rewrite`   |
 
-### All Shell Functions
+### All shell functions
 
-#### HERMIT.Dictionary.AlphaConversion
+#### [`HERMIT.Dictionary.AlphaConversion`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-AlphaConversion.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -36,7 +36,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `alpha-top`          | `RewriteH LCore`             |
 | `unshadow`           | `RewriteH LCore`             |
 
-#### HERMIT.Dictionary.Navigation
+#### `HERMIT.Dictionary.Navigation`
 
 | Name | Type | Done |
 |------|-----:|------|
