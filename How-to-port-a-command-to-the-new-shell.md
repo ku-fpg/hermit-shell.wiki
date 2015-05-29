@@ -6,9 +6,16 @@ You can get a complete listing of supported commands direct from the server.
 > cd examples/fib
 > hermit-shell Fib.hs
 [Lots of text]
-HERMIT> bnf
-<Shell> ::= display
-        |   ...
+HERMIT> bnf 
+type Shell () where
+  display ::                      Shell ()
+  rewrite :: Rewrite LCore ->     Shell ()
+  rewrite :: Rewrite LCoreTC ->   Shell ()
+  ...
+
+type Rewrite LCore where
+  anyCall :: Rewrite LCore ->     Rewrite LCore
+  ... 
 ...
 ````
 
