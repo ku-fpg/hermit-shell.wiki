@@ -1,23 +1,3 @@
-### Check to see if it has already been ported.
-
-You can get a complete listing of supported commands direct from the server.
-
-````
-> cd examples/fib
-> hermit-shell Fib.hs
-[Lots of text]
-HERMIT> bnf 
-{- Shell () -}
-display ::                      Shell ()
-rewrite :: Rewrite LCore ->     Shell ()
-rewrite :: Rewrite LCoreTC ->   Shell ()
-...
-
-{- Rewrite LCore -}
-anyCall :: Rewrite LCore ->     Rewrite LCore
-... 
-...
-````
 
 ### Find the command in the **hermit** repo
 
@@ -94,8 +74,24 @@ HERMIT> rewrite (anyTd recToNonRec)
 ### Notes
 
  * Sometimes, you need to add a new type. See module `HERMIT.API.Types` for examples.
+ * Idea - not implemented yet - You should be able to get a complete listing of supported commands direct from the server.
 
+````
+> cd examples/fib
+> hermit-shell Fib.hs
+[Lots of text]
+HERMIT> bnf 
+{- Shell () -}
+display ::                      Shell ()
+rewrite :: Rewrite LCore ->     Shell ()
+rewrite :: Rewrite LCoreTC ->   Shell ()
+...
 
+{- Rewrite LCore -}
+anyCall :: Rewrite LCore ->     Rewrite LCore
+... 
+...
+````
 
 
 
