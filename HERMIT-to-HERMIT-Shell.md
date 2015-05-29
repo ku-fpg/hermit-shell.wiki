@@ -1,4 +1,4 @@
-#### Symbols
+### Symbols
 
 | | Meaning |
 |-----|----|
@@ -6,6 +6,18 @@
 | :speaker:          | implemented in client | 
 | :left_right_arrow: | tested by hand, front to back, implies :microphone: & :speaker: |
 | :white_check_mark: | In a unit test. The test may or may not run |
+
+### Types
+
+HERMIT Type | HERMIT-shell Type | Notes
+----------- | ----------------- | -----
+`RhsOfName`                 |             |
+`TransformH :: * -> * -> *` | `Transform` |
+`LCoreTC`                   |             |
+`LocalPathH`                | `LocalPath` |
+`RewriteH`                  | `Rewrite`   |
+
+### All Shell Functions
 
 #### HERMIT.Dictionary.AlphaConversion
 
@@ -30,6 +42,8 @@
 |------|-----:|------|
 | rhs-of | RhsOfName -> TransformH LCoreTC LocalPathH | :left_right_arrow: |
 | ... | ... | |
+
+------------
 
 Command/Type | HERMIT location | HERMIT-shell equivalent | HERMIT-shell location | Notes
 ------------ | --------------- | ----------------------- | --------------------- | -----
@@ -110,13 +124,6 @@ Command/Type | HERMIT location | HERMIT-shell equivalent | HERMIT-shell location
 `not :: TransformH LCore () -> TransformH LCore ()` | [`HERMIT.Dictionary.Kure`][11] | `not_` 
 
 
-HERMIT Type | HERMIT-shell Type | Notes
------------ | ----------------- | -----
-`RhsOfName`                 |             |
-`TransformH :: * -> * -> *` | `Transform` |
-`LCoreTC`                   |             |
-`LocalPathH`                | `LocalPath` |
-`RewriteH`                  | `Rewrite`   |
 
 [1]: https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Navigation.html
 [2]: https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-AlphaConversion.html
