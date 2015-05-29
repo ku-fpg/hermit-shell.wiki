@@ -31,10 +31,9 @@ externals =
 
 ### Transfer the command to the correct place in hermit-shell
 
-Example: in the module HERMIT.API.Binding
-
 Transfer the external definitions, adding an `External` instance if needed.
-This has allows the `Server` to understand the command. For now, we leave the command names as is (the are just Strings)
+
+Example: in HERMIT.Server.Parser.Rewrite, in the hermit-shell repo:
 
 ````haskell
 instance External (RewriteH LCore) where
@@ -48,11 +47,32 @@ instance External (RewriteH LCore) where
     ]
 ````
 
-You may need to add some imports, to input `promoteBindR nonrecToRecR`, etc. Look at the module you copied from to see this.
+ * This has allows the `Server` to understand the command. For now, we leave the command names as is (the are just Strings)
+
+ * You may need to add some imports, to input `promoteBindR nonrecToRecR`, etc. Look at the module you copied from to see this.
 
 ### Add an API entry for the command
 
-Now, add
+Now, add an API entry.
+
+Example: in the module HERMIT.API.Binding, in the hermit-shell repo, add:
+
+````haskell
+-- | Convert a non-recursive binding into a recursive binding group with a single definition.
+--   NonRec v e ==> Rec [Def v e]
+nonrecToRec :: Rewrite Core
+nonrecToRec = Transform $ method "nonrecToRec" []
+
+-- | Convert a singleton recursive binding into a non-recursive binding group.
+--   Rec [Def v e] ==> NonRec v e,  (v not free in e)
+recToNonrec :: Rewrite Core
+recToNonrec = Transform $ method "rec-to-nonrec" []
+````
+
+ * `Transform` is the generalization of `Rewrite`, hence the `Transform` constructor.
+ * `RewriteH` has been simplified to `Rewrite`, for the API.
+
+
 
 
 
