@@ -40,7 +40,7 @@ instance External (RewriteH LCore) where
 
 ### Add an API entry for the command
 
-Now, add an API entry.
+Now, add an API entry. Remember to add the haddock comment.
 
 Example: in the module `HERMIT.API.Binding`, in the hermit-shell repo, add:
 
