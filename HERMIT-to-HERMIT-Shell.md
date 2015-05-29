@@ -23,25 +23,25 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| alpha              | RewriteH LCore | 
-| alpha-lam          | String -> RewriteH LCore	|
-| alpha-lam          | RewriteH LCore |
-| alpha-case-binder  | String -> RewriteH LCore |
-| alpha-case-binder  | RewriteH LCore |
-| alpha-alt          | RewriteH LCore |
-| alpha-case         | RewriteH LCore |
-| alpha-let          | [String] -> RewriteH LCore |
-| alpha-let          | RewriteH LCore |
-| alpha-top          | [String] -> RewriteH LCore |
-| alpha-top          | RewriteH LCore |
-| unshadow           | RewriteH LCore |
+| `alpha`              | `RewriteH LCore`             |
+| `alpha-lam`          | `String -> RewriteH LCore`   |
+| `alpha-lam`          | `RewriteH LCore`             |
+| `alpha-case-binder`  | `String -> RewriteH LCore`   |
+| `alpha-case-binder`  | `RewriteH LCore`             |
+| `alpha-alt`          | `RewriteH LCore`             |
+| `alpha-case`         | `RewriteH LCore`             |
+| `alpha-let`          | `[String] -> RewriteH LCore` |
+| `alpha-let`          | `RewriteH LCore`             |
+| `alpha-top`          | `[String] -> RewriteH LCore` |
+| `alpha-top`          | `RewriteH LCore`             |
+| `unshadow`           | `RewriteH LCore`             |
 
 #### HERMIT.Dictionary.Navigation
 
 | Name | Type | Done |
 |------|-----:|------|
-| rhs-of | RhsOfName -> TransformH LCoreTC LocalPathH | :left_right_arrow: |
-| ... | ... | |
+| `rhs-of` | `RhsOfName -> TransformH LCoreTC LocalPathH` | :left_right_arrow: |
+| ...      | ...                                          |                    |
 
 ------------
 
