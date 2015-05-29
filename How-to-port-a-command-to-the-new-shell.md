@@ -54,7 +54,7 @@ instance External (RewriteH LCore) where
     ]
 ````
 
- * This has allows the `Server` to understand the command. For now, we leave the command names as is (the are just Strings)
+ * This has allows the `Server` to understand the command. For now, we leave the command names as is (the are just `String`s)
 
  * You may need to add some imports, to input `promoteBindR nonrecToRecR`, etc. Look at the module you copied from to see this.
 
@@ -62,7 +62,7 @@ instance External (RewriteH LCore) where
 
 Now, add an API entry.
 
-Example: in the module HERMIT.API.Binding, in the hermit-shell repo, add:
+Example: in the module `HERMIT.API.Binding`, in the hermit-shell repo, add:
 
 ````haskell
 -- | Convert a non-recursive binding into a recursive binding group with a single definition.
@@ -93,7 +93,7 @@ HERMIT> rewrite (anyTd recToNonRec)
 
 ### Notes
 
- * Sometimes, you need to add a new type. See module HERMIT.API.Types for examples.
+ * Sometimes, you need to add a new type. See module `HERMIT.API.Types` for examples.
 
 
 
