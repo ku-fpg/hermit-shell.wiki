@@ -70,17 +70,15 @@ HERMIT> setPath (rhsOf "fib")
 HERMIT> rewrite (anyTd recToNonRec)
 ...
 ````
+### Polymorphism
+
+Sometimes, a command is used a different types. All transmitted command *must* be monomorphic.  We use extra `Proxy` arguments to enable this. Look for `anyCall` or `focus` (not implemented yet) for an example.
+
+
 
 ### Notes
 
  * Sometimes, you need to add a new type. See module `HERMIT.API.Types` for examples.
- * You can cut work by having polymorphic commands take type arguments.
-
-````
-   , external "anyCall<LCore>"   (anyCallR_LCore :: RewriteH LCore -> RewriteH LCore)
-````
-
-(Maybe a `Proxy LCore` argument would be better, because as first argument, it would do a type-case for us)
 
  * Idea - not implemented yet - You should be able to get a complete listing of supported commands direct from the server.
 
