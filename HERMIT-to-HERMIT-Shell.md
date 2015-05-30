@@ -327,7 +327,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `rhs-of` | `RhsOfName -> TransformH LCoreTC LocalPathH` | |
 | `binding-group-of` | `String -> TransformH LCoreTC LocalPathH` | |
-| `binding-of` | `BindingName -> TransformH LCoreTC LocalPathH` | |
+| `binding-of` | `BindingName -> TransformH LCoreTC LocalPathH` | :white_check_mark: |
 | `occurrence-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | |
 | `application-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | |
 | `consider` | `Considerable -> TransformH LCore LocalPathH` | |
