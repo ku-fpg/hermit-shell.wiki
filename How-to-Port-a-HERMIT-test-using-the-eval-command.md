@@ -14,18 +14,18 @@ bash-extended-with [ case-elim-inline-scrutinee , inline [ 'unwrap, 'wrap, '*, '
 { [def-rhs, let-body] ; alpha-lam 'n } -- cosmetic
 ```
 
-As a exec version, it would be written, in FacScript.hs:
+As a eval version, it would be written, in FacScript.hs:
 
 ```
 script :: Shell ()
 script = do
-  exec "load-as-rewrite \"WWA\" \"WW-Ass-A.hss\""
-  exec "flatten-module"
-  exec "binding-of 'fac"
-  exec "ww-split [| wrap |] [| unwrap |] (ww-AssA-to-AssC WWA)"
-  exec "bash-extended-with [ case-elim-inline-scrutinee , inline [ 'unwrap, 'wrap, '*, '- ] ]"
+  eval "load-as-rewrite \"WWA\" \"WW-Ass-A.hss\""
+  eval "flatten-module"
+  eval "binding-of 'fac"
+  eval "ww-split [| wrap |] [| unwrap |] (ww-AssA-to-AssC WWA)"
+  eval "bash-extended-with [ case-elim-inline-scrutinee , inline [ 'unwrap, 'wrap, '*, '- ] ]"
 
-  exec "{ [def-rhs, let-body] ; alpha-lam 'n } -- cosmetic"
+  eval "{ [def-rhs, let-body] ; alpha-lam 'n } -- cosmetic"
 ```
 
 See. Easy!
