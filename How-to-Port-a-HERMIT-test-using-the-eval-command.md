@@ -17,6 +17,7 @@ bash-extended-with [ case-elim-inline-scrutinee , inline [ 'unwrap, 'wrap, '*, '
 As a eval version, it would be written, in FacScript.hs:
 
 ```
+import HERMIT.API
 script :: Shell ()
 script = do
   eval "load-as-rewrite \"WWA\" \"WW-Ass-A.hss\""
@@ -27,6 +28,19 @@ script = do
 
   eval "{ [def-rhs, let-body] ; alpha-lam 'n } -- cosmetic"
 ```
+Remember to copy the `WW-Ass-A.hss` file into the same directory. Now you can run the test.
+
+```
+> hermit-shell Fac.hs +Main
+...
+HERMIT> :l FacScript.hs
+...
+HERMIT> send script
+...
+HERMIT> resume
+```
 
 See. Easy!
+
+
 
