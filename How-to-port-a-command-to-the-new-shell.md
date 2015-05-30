@@ -74,6 +74,14 @@ HERMIT> rewrite (anyTd recToNonRec)
 ### Notes
 
  * Sometimes, you need to add a new type. See module `HERMIT.API.Types` for examples.
+ * You can cut work by having polymorphic commands take type arguments.
+
+````
+   , external "anyCall<LCore>"   (anyCallR_LCore :: RewriteH LCore -> RewriteH LCore)
+````
+
+(Maybe a `Proxy LCore` argument would be better, because as first argument, it would do a type-case for us)
+
  * Idea - not implemented yet - You should be able to get a complete listing of supported commands direct from the server.
 
 ````
