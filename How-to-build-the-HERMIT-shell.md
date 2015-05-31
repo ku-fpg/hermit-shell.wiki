@@ -35,4 +35,18 @@ To run
 HERMIT> display
 ````
 
+## Build Issues
+
+If something goes wrong - ASK!
+
+ * Make sure you have the latest version of everything
+
+````
+> ( cd kure ; git pull 
+> ( cd remote-json ; git pull )
+> ( cd hermit ; git pull )
+````
+
+You can also use github's tools for this.
+
 
