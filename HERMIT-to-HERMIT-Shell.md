@@ -42,13 +42,13 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `unfold-basic-combinator` | `RewriteH LCore` | |
-| `simplify` | `RewriteH LCore` | |
-| `bash` | `RewriteH LCore` | |
-| `smash` | `RewriteH LCore` | |
-| `bash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | |
-| `smash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | |
-| `bash-debug` | `RewriteH LCore` | |
+| `unfold-basic-combinator` | `RewriteH LCore` | :microphone: :speaker: |
+| `simplify` | `RewriteH LCore` | :microphone: :speaker: |
+| `bash` | `RewriteH LCore` | :microphone: :speaker: |
+| `smash` | `RewriteH LCore` | :microphone: :speaker: |
+| `bash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | :microphone: :speaker: |
+| `smash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | :microphone: :speaker: |
+| `bash-debug` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Debug`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Debug.hs)
 
