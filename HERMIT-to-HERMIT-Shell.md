@@ -23,20 +23,20 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `alpha` | `RewriteH LCore` | |
+| `alpha` | `RewriteH LCore` | :microphone: :speaker: |
 | `alpha-lam` | `String -> RewriteH LCore` | |
 | `alpha-lam` | `RewriteH LCore` | |
 | `alpha-case-binder` | `String -> RewriteH LCore` | |
 | `alpha-case-binder` | `RewriteH LCore` | |
 | `alpha-alt` | `RewriteH LCore` | |
 | `alpha-alt` | `[String] -> RewriteH LCore` | |
-| `alpha-case` | `RewriteH LCore` | |
+| `alpha-case` | `RewriteH LCore` | :microphone: :speaker: |
 | `alpha-let` | `[String] -> RewriteH LCore` | |
 | `alpha-let` | `RewriteH LCore` | |
 | `alpha-top` | `[String] -> RewriteH LCore` | |
 | `alpha-top` | `RewriteH LCore` | |
-| `alpha-prog` | `RewriteH LCore` | |
-| `unshadow` | `RewriteH LCore` | |
+| `alpha-prog` | `RewriteH LCore` | :microphone: :speaker: |
+| `unshadow` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Composite`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Composite.hs)
 
