@@ -5,7 +5,7 @@ concatVanishes | Flatten.hs   | Flatten.hss | -safety=unsafe
 concatVanishes | QSort.hs     | QSort.hss   | -safety=unsafe
 concatVanishes | Rev.hs       | Rev.hss     | -safety=unsafe
 evaluation     | Eval.hs      | Eval.hss    |
-factorial      | Fac.hs       | Fac.hss     |
+factorial      | Fac.hs       | Fac.hss     | Broken in GHC 7.10 (but not in 7.8) due to let/app invariant issue
 fib-stream     | Fib.hs       | Fib.hss     | **broken due to Core Parser**
 fib-tuple      | Fib.hs       | Fib.hss"    |
 flatten        | Flatten.hs   | Flatten.hec | -safety=unsafe
