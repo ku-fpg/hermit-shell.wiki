@@ -54,10 +54,10 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `trace` | `String -> RewriteH LCoreTC` | |
-| `observe` | `String -> RewriteH LCoreTC` | |
-| `observe-failure` | `String -> RewriteH LCoreTC -> RewriteH LCoreTC` | |
-| `bracket` | `String -> RewriteH LCoreTC -> RewriteH LCoreTC` | |
+| `trace` | `String -> RewriteH LCoreTC` | :microphone: :speaker: |
+| `observe` | `String -> RewriteH LCoreTC` | :microphone: :speaker: |
+| `observe-failure` | `String -> RewriteH LCoreTC -> RewriteH LCoreTC` | :microphone: :speaker: |
+| `bracket` | `String -> RewriteH LCoreTC -> RewriteH LCoreTC` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.FixPoint`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-FixPoint.hs)
 
