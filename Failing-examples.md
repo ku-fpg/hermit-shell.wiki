@@ -5,3 +5,5 @@
     `"Rewrite failed:This rewrite can only succeed at quantified nodes."`:
   - NewLast.hss works with hermit but not hermit-shell
   - new_reverse works with hermit but not hermit-shell
+
+* Some commands take lists as arguments (e.g., `bashExtendedWith`), but we don't currently have an `External [a]` instance.
