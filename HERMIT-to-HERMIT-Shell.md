@@ -483,6 +483,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
+| `ww-result-factorisation` | | |
 | `ww-result-factorisation-unsafe` | | |
 | `ww-result-split-unsafe` | | |
 | `ww-result-split-static-arg-unsafe` | | |
