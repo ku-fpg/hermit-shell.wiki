@@ -567,10 +567,10 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `}` | `KernelEffect` | :speaker: |
 | `load` | `String -> String -> ScriptEffect` | :microphone: :speaker: |
 | `load-and-run` | `String -> ScriptEffect` | :microphone: :speaker: |
-| `save` | | |
-| `save-verbose` | | |
-| `save-script` | | |
-| `load-as-rewrite` | | |
+| `save` | `String -> ScriptEffect` | :microphone: :speaker: |
+| `save-verbose` | `String -> ScriptEffect` | :microphone: :speaker: |
+| `save-script` | `String -> String -> ScriptEffect` | :microphone: :speaker: |
+| `load-as-rewrite` | `String -> String -> ScriptEffect` | :microphone: :speaker: |
 | `script-to-rewrite` | | |
 | `define-script` | | |
 | `define-rewrite` | | |
