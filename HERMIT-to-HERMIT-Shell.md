@@ -531,9 +531,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `resume` | | |
-| `abort` | | |
-| `continue` | | |
+| `resume` | `ShellEffect` | :microphone: :speaker: |
+| `abort` | `ShellEffect` | :microphone: :speaker: |
+| `continue` | `ShellEffect` | :microphone: :speaker: |
 | `gc` | | |
 | `gc` | | |
 | `display` | | |
