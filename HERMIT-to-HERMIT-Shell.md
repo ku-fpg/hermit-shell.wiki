@@ -74,7 +74,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `fold` | `HermitName -> RewriteH LCore` | |
+| `fold` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Function`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Function.hs)
 
