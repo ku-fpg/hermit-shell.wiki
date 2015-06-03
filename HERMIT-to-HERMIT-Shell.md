@@ -462,7 +462,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `split-1-beta` | `CoreString -> RewriteH LCore` | |
 | `split-2-beta` | `CoreString -> RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.WorkerWrapper/Fix`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper/Fix.hs)
+### [`HERMIT.Dictionary.WorkerWrapper.Fix`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper.Fix.hs)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -479,7 +479,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `ww-generate-fusion-unsafe` | `TransformH LCore ()` | |
 | `ww-fusion` | `BiRewriteH LCore` | |
 
-### [`HERMIT.Dictionary.WorkerWrapper.FixResult`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-FixResult.hs)
+### [`HERMIT.Dictionary.WorkerWrapper.FixResult`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-FixResult.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -502,32 +502,32 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `ww-result-generate-fusion-unsafe` | `TransformH LCore ()` | |
 | `ww-result-fusion` | `BiRewriteH LCore` | |
 
-### [`HERMIT/PrettyPrinter/AST`](https://hackage.haskell.org/package/hermit/docs/HERMIT/PrettyPrinter/AST.hs)
+### [`HERMIT.PrettyPrinter.AST`](https://hackage.haskell.org/package/hermit/docs/HERMIT-PrettyPrinter-AST.html)
 
 | Name | Type | Done |
 |------|-----:|------|
 | `ast` | | |
 
-### [`HERMIT/PrettyPrinter/Clean`](https://hackage.haskell.org/package/hermit/docs/HERMIT/PrettyPrinter/Clean.hs)
+### [`HERMIT.PrettyPrinter.Clean`](https://hackage.haskell.org/package/hermit/docs/HERMIT-PrettyPrinter-Clean.html)
 
 | Name | Type | Done |
 |------|-----:|------|
 | `clean` | | |
 
-### [`HERMIT/PrettyPrinter/GHC`](https://hackage.haskell.org/package/hermit/docs/HERMIT/PrettyPrinter/GHC.hs)
+### [`HERMIT.PrettyPrinter.GHC`](https://hackage.haskell.org/package/hermit/docs/HERMIT-PrettyPrinter-GHC.html)
 
 | Name | Type | Done |
 |------|-----:|------|
 | `ghc` | | |
 
-### [`HERMIT/Shell/Dictionary`](https://hackage.haskell.org/package/hermit/docs/HERMIT/Shell/Dictionary.hs)
+### [`HERMIT.Shell.Dictionary`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Shell-Dictionary.html)
 
 | Name | Type | Done |
 |------|-----:|------|
 | `help` | | |
 | `help` | | |
 
-### [`HERMIT/Shell/Externals`](https://hackage.haskell.org/package/hermit/docs/HERMIT/Shell/Externals.hs)
+### [`HERMIT.Shell.Externals`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Shell-Externals.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -579,7 +579,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `stop-script` | | |
 | `possible-rewrites` | `CommandLineState -> TransformH LCore String` | |
 
-### [`HERMIT/Shell/Proof`](https://hackage.haskell.org/package/hermit/docs/HERMIT/Shell/Proof.hs)
+### [`HERMIT.Shell.Proof`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Shell-Proof.html)
 
 | Name | Type | Done |
 |------|-----:|------|
