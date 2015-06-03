@@ -571,12 +571,12 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `save-verbose` | `String -> ScriptEffect` | :microphone: :speaker: |
 | `save-script` | `String -> String -> ScriptEffect` | :microphone: :speaker: |
 | `load-as-rewrite` | `String -> String -> ScriptEffect` | :microphone: :speaker: |
-| `script-to-rewrite` | | |
-| `define-script` | | |
-| `define-rewrite` | | |
-| `run-script` | | |
-| `display-scripts` | | |
-| `stop-script` | | |
+| `script-to-rewrite` | | :microphone: :speaker: |
+| `define-script` | | :microphone: :speaker: |
+| `define-rewrite` | | :microphone: :speaker: |
+| `run-script` | | :microphone: :speaker: |
+| `display-scripts` | | :microphone: :speaker: |
+| `stop-script` | | :microphone: :speaker: |
 | `possible-rewrites` | `CommandLineState -> TransformH LCore String` | |
 
 ### [`HERMIT.Shell.Proof`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Shell-Proof.html)
