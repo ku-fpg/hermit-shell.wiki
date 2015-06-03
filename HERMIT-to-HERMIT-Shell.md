@@ -531,7 +531,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `gc` | | |
 | `gc` | | |
 | `display` | | |
-| `up` | | |
+| `up` | `KernelEffect` | :microphone: :speaker: |
 | `navigate` | | |
 | `command-line` | | |
 | `set-window` | | |
