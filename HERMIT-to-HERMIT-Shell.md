@@ -63,10 +63,10 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `fix-intro` | `RewriteH LCore` | |
-| `fix-computation-rule` | `BiRewriteH LCore` | |
-| `fix-rolling-rule` | ` BiRewriteH LCore` | |
-| `fix-fusion-rule` | | |
+| `fix-intro` | `RewriteH LCore` | :microphone: :speaker: |
+| `fix-computation-rule` | `BiRewriteH LCore` | :microphone: :speaker: |
+| `fix-rolling-rule` | ` BiRewriteH LCore` | :microphone: :speaker: |
+| `fix-fusion-rule` | `String -> String -> String -> RewriteH LCore -> RewriteH LCore -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
 | `fix-fusion-rule-unsafe` | | |
 | `fix-fusion-rule-unsafe` | | |
 
