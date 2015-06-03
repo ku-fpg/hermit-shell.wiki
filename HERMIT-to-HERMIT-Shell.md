@@ -542,7 +542,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `goto` | | |
 | `goto` | | |
 | `tag` | `String -> ShellEffect` | :microphone: :speaker: |
-| `diff` | `AST -> AST -> ShellEffect` | :microphone: :speaker: |
+| `diff` | `AST -> AST -> QueryFun` | :microphone: :speaker: |
 | `set-pp-diffonly` | | |
 | `set-fail-hard` | | |
 | `set-auto-corelint` | | |
