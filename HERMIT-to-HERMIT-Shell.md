@@ -112,8 +112,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `inline` | `RewriteH LCore` | |
 | `inline` | `OccurrenceName -> RewriteH LCore` | |
 | `inline` | `[String] -> RewriteH LCore` | |
-| `inline-case-scrutinee` | `RewriteH LCore` | |
-| `inline-case-alternative` | `RewriteH LCore` | |
+| `inline-case-scrutinee` | `RewriteH LCore` | :microphone: :speaker: |
+| `inline-case-alternative` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Kure`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Kure.hs)
 
