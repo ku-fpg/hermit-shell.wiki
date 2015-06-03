@@ -102,8 +102,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `induction` | `HermitName -> RewriteH LCore` | |
-| `prove-by-cases` | `HermitName -> RewriteH LCore` | |
+| `induction` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
+| `prove-by-cases` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Inline`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Inline.hs)
 
