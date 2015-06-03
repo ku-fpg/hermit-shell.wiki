@@ -19,7 +19,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 ### All shell functions
 
-### [`HERMIT.Dictionary.AlphaConversion`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-AlphaConversion.hs)
+### [`HERMIT.Dictionary.AlphaConversion`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-AlphaConversion.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -38,7 +38,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `alpha-prog` | `RewriteH LCore` | :microphone: :speaker: |
 | `unshadow` | `RewriteH LCore` | :microphone: :speaker: |
 
-### [`HERMIT.Dictionary.Composite`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Composite.hs)
+### [`HERMIT.Dictionary.Composite`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Composite.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -50,7 +50,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `smash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | |
 | `bash-debug` | `RewriteH LCore` | :microphone: :speaker: |
 
-### [`HERMIT.Dictionary.Debug`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Debug.hs)
+### [`HERMIT.Dictionary.Debug`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Debug.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -59,7 +59,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `observe-failure` | `String -> RewriteH LCoreTC -> RewriteH LCoreTC` | :microphone: :speaker: |
 | `bracket` | `String -> RewriteH LCoreTC -> RewriteH LCoreTC` | :microphone: :speaker: |
 
-### [`HERMIT.Dictionary.FixPoint`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-FixPoint.hs)
+### [`HERMIT.Dictionary.FixPoint`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-FixPoint.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -70,13 +70,13 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `fix-fusion-rule-unsafe` | `String -> String -> String -> RewriteH LCore -> BiRewriteH LCore` | |
 | `fix-fusion-rule-unsafe` | `String -> String -> String -> BiRewriteH LCore` | |
 
-### [`HERMIT.Dictionary.Fold`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Fold.hs)
+### [`HERMIT.Dictionary.Fold`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Fold.html)
 
 | Name | Type | Done |
 |------|-----:|------|
 | `fold` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
 
-### [`HERMIT.Dictionary.Function`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Function.hs)
+### [`HERMIT.Dictionary.Function`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Function.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -84,7 +84,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `static-arg-types` | `RewriteH LCore` | :microphone: :speaker: |
 | `static-arg-pos` | `[Int] -> RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.GHC`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-GHC.hs)
+### [`HERMIT.Dictionary.GHC`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-GHC.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -98,14 +98,14 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `load-lemma-library` | `HermitName -> LemmaName -> TransformH LCore String` | |
 | `inject-dependency` | `String -> TransformH LCore ()` | :microphone: :speaker: |
 
-### [`HERMIT.Dictionary.Induction`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Induction.hs)
+### [`HERMIT.Dictionary.Induction`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Induction.html)
 
 | Name | Type | Done |
 |------|-----:|------|
 | `induction` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
 | `prove-by-cases` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
 
-### [`HERMIT.Dictionary.Inline`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Inline.hs)
+### [`HERMIT.Dictionary.Inline`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Inline.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -115,7 +115,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `inline-case-scrutinee` | `RewriteH LCore` | :microphone: :speaker: |
 | `inline-case-alternative` | `RewriteH LCore` | :microphone: :speaker: |
 
-### [`HERMIT.Dictionary.Kure`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Kure.hs)
+### [`HERMIT.Dictionary.Kure`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Kure.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -168,14 +168,14 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `atPath` | `TransformH LCoreTC LocalPathH -> TransformH LCoreTC LCoreTC` | |
 | `atPath` | `TransformH LCoreTC LocalPathH -> TransformH LCore LCore` | |
 
-### [`HERMIT.Dictionary.Local.Bind`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Bind.hs)
+### [`HERMIT.Dictionary.Local.Bind`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Bind.html)
 
 | Name | Type | Done |
 |------|-----:|------|
 | `nonrec-to-rec` | `RewriteH LCore` | |
 | `rec-to-nonrec` | `RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.Local.Case`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Case.hs)
+### [`HERMIT.Dictionary.Local.Case`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Case.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -218,7 +218,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `cast-float-lam` | `RewriteH LCore` | |
 | `cast-elim-unsafe` | `RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.Local.Let`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Let.hs)
+### [`HERMIT.Dictionary.Local.Let`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Let.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -252,7 +252,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `prog-bind-nonrec-elim` | `RewriteH LCore` | |
 | `prog-bind-rec-elim` | `RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.Local`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local.hs)
+### [`HERMIT.Dictionary.Local`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -266,7 +266,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `push` | `String -> RewriteH LCore -> RewriteH LCore` | |
 | `push-unsafe` | `String -> RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.Navigation/Crumbs`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Navigation/Crumbs.hs)
+### [`HERMIT.Dictionary.Navigation.Crumbs`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Navigation-Crumbs.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -321,7 +321,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `eq-lhs` | | |
 | `eq-rhs` | | |
 
-### [`HERMIT.Dictionary.Navigation`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Navigation.hs)
+### [`HERMIT.Dictionary.Navigation`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Navigation.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -338,7 +338,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `parent-of` | `TransformH LCore LocalPathH -> TransformH LCore LocalPathH` | |
 | `parent-of` | `TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH` | |
 
-### [`HERMIT.Dictionary.New`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-New.hs)
+### [`HERMIT.Dictionary.New`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-New.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -346,7 +346,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `nonrec-intro` | `String -> CoreString -> RewriteH LCore` | |
 
 
-### [`HERMIT.Dictionary.Query`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Query.hs)
+### [`HERMIT.Dictionary.Query`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Query.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -354,7 +354,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `compare-bound-ids` | `HermitName -> HermitName -> TransformH LCoreTC ()` | |
 | `compare-core-at` | ` TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH -> TransformH LCoreTC ()` | |
 
-### [`HERMIT.Dictionary.Reasoning`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Reasoning.hs)
+### [`HERMIT.Dictionary.Reasoning`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Reasoning.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -398,7 +398,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `lemma` | `LemmaName -> RewriteH LCore` | |
 | `lemma-unsafe` | `LemmaName -> RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.Remembered`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Remembered.hs)
+### [`HERMIT.Dictionary.Remembered`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Remembered.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -408,7 +408,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `fold-any-remembered` | `RewriteH LCore` | |
 | `show-remembered` | `PrettyPrinter -> PrettyH LCore` | |
 
-### [`HERMIT.Dictionary.Rules`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Rules.hs)
+### [`HERMIT.Dictionary.Rules`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Rules.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -424,7 +424,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `spec-constr` | `RewriteH LCore` | |
 | `specialise` | `RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.Undefined`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Undefined.hs)
+### [`HERMIT.Dictionary.Undefined`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Undefined.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -440,7 +440,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `undefined-cast` | `RewriteH LCore` | |
 | `undefined-tick` | `RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.Unfold`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Unfold.hs)
+### [`HERMIT.Dictionary.Unfold`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Unfold.html)
 
 | Name | Type | Done |
 |------|-----:|------|
@@ -452,7 +452,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `specialize` | `RewriteH LCore` | |
 | `unsafe-replace` | `CoreString -> RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.WorkerWrapper/Common`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper/Common.hs)
+### [`HERMIT.Dictionary.WorkerWrapper.Common`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-Common.html)
 
 | Name | Type | Done |
 |------|-----:|------|
