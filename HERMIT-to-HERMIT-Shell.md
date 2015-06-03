@@ -121,30 +121,30 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `id` | `RewriteH LCore` | |
 | `id` | `RewriteH LCoreTC` | |
-| `success` | `TransformH LCore ()` | |
-| `fail` | `String -> RewriteH LCore` | |
+| `success` | `TransformH LCore ()` | :microphone: :speaker: |
+| `fail` | `String -> RewriteH LCore` | :microphone: :speaker: |
 | `<+` | `RewriteH LCore -> RewriteH LCore -> RewriteH LCore` | |
 | `<+` | `TransformH LCore () -> TransformH LCore () -> TransformH LCore ()` | |
 | `>>>` | `RewriteH LCore -> RewriteH LCore -> RewriteH LCore` | |
 | `>>>` | `BiRewriteH LCore -> BiRewriteH LCore -> BiRewriteH LCore` | |
 | `>>>` | `RewriteH LCoreTC -> RewriteH LCoreTC -> RewriteH LCoreTC` | |
-| `>+>` | `RewriteH LCore -> RewriteH LCore -> RewriteH LCore` | |
-| `try` | `RewriteH LCore -> RewriteH LCore` | |
-| `repeat` | `RewriteH LCore -> RewriteH LCore` | |
-| `replicate` | `Int -> RewriteH LCore -> RewriteH LCore` | |
-| `all` | `RewriteH LCore -> RewriteH LCore` | |
-| `any` | `RewriteH LCore -> RewriteH LCore` | |
-| `one` | `RewriteH LCore -> RewriteH LCore` | |
-| `all-bu` | `RewriteH LCore -> RewriteH LCore` | |
-| `all-td` | `RewriteH LCore -> RewriteH LCore` | |
-| `all-du` | `RewriteH LCore -> RewriteH LCore` | |
-| `any-bu` | `RewriteH LCore -> RewriteH LCore` | |
-| `any-td` | `RewriteH LCore -> RewriteH LCore` | |
-| `any-du` | `RewriteH LCore -> RewriteH LCore` | |
-| `one-td` | `RewriteH LCore -> RewriteH LCore` | |
-| `one-bu` | `RewriteH LCore -> RewriteH LCore` | |
-| `prune-td` | `RewriteH LCore -> RewriteH LCore` | |
-| `innermost` | `RewriteH LCore -> RewriteH LCore` | |
+| `>+>` | `RewriteH LCore -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `try` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `repeat` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `replicate` | `Int -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `all` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `any` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `one` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `all-bu` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `all-td` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `all-du` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `any-bu` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `any-td` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `any-du` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `one-td` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `one-bu` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `prune-td` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `innermost` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `focus` | `TransformH LCoreTC LocalPathH -> RewriteH LCoreTC -> RewriteH LCoreTC` | |
 | `focus` | `TransformH LCoreTC LocalPathH -> TransformH LCoreTC String -> TransformH LCoreTC String` | |
 | `focus` | `LocalPathH -> RewriteH LCoreTC -> RewriteH LCoreTC` | |
@@ -153,17 +153,17 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `focus` | `TransformH LCore LocalPathH -> TransformH LCore String -> TransformH LCore String` | |
 | `focus` | `LocalPathH -> RewriteH LCore -> RewriteH LCore` | |
 | `focus` | `LocalPathH -> TransformH LCore String -> TransformH LCore String` | |
-| `when` | `TransformH LCore () -> RewriteH LCore -> RewriteH LCore` | |
-| `not` | `TransformH LCore () -> TransformH LCore ()` | |
-| `invert` | `BiRewriteH LCore -> BiRewriteH LCore` | |
-| `forward` | `BiRewriteH LCore -> RewriteH LCore` | |
-| `backward` | `BiRewriteH LCore -> RewriteH LCore` | |
-| `test` | `RewriteH LCore -> TransformH LCore String` | |
-| `any-call` | `RewriteH LCore -> RewriteH LCore` | |
-| `promote` | `RewriteH LCore -> RewriteH LCoreTC` | |
+| `when` | `TransformH LCore () -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `not` | `TransformH LCore () -> TransformH LCore ()` | :microphone: :speaker: |
+| `invert` | `BiRewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
+| `forward` | `BiRewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `backward` | `BiRewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `test` | `RewriteH LCore -> TransformH LCore String` | :microphone: :speaker: |
+| `any-call` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `promote` | `RewriteH LCore -> RewriteH LCoreTC` | :microphone: :speaker: |
 | `extract` | `RewriteH LCoreTC -> RewriteH LCore` | |
 | `extract` | `TransformH LCoreTC String -> TransformH LCore String` | |
-| `between` | `Int -> Int -> RewriteH LCoreTC -> RewriteH LCoreTC` | |
+| `between` | `Int -> Int -> RewriteH LCoreTC -> RewriteH LCoreTC` | :microphone: :speaker: |
 | `atPath` | `TransformH LCore LocalPathH -> TransformH LCore LCore` | |
 | `atPath` | `TransformH LCoreTC LocalPathH -> TransformH LCoreTC LCoreTC` | |
 | `atPath` | `TransformH LCoreTC LocalPathH -> TransformH LCore LCore` | |
