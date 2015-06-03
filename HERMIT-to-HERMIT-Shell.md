@@ -537,12 +537,12 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `set-window` | `ShellEffect` | :microphone: :speaker: |
 | `top` | `KernelEffect` | :microphone: :speaker: |
 | `log` | `QueryFun` | :microphone: :speaker: |
-| `back` | | |
-| `step` | | |
+| `back` | `ShellEffect` | :microphone: :speaker: |
+| `step` | `ShellEffect` | :microphone: :speaker: |
 | `goto` | | |
 | `goto` | | |
-| `tag` | | |
-| `diff` | | |
+| `tag` | `String -> ShellEffect` | :microphone: :speaker: |
+| `diff` | `AST -> AST -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-diffonly` | | |
 | `set-fail-hard` | | |
 | `set-auto-corelint` | | |
