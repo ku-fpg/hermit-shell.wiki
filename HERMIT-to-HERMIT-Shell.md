@@ -88,15 +88,15 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `deshadow-prog` | `RewriteH LCore` | |
-| `dezombify` | `RewriteH LCore` | |
-| `occurrence-analysis` | `RewriteH LCore` | |
-| `lint-expr` | `TransformH LCoreTC String` | |
-| `lint-module` | `TransformH LCoreTC String` | |
-| `lint` | `TransformH LCoreTC String` | |
+| `deshadow-prog` | `RewriteH LCore` | :microphone: :speaker: |
+| `dezombify` | `RewriteH LCore` | :microphone: :speaker: |
+| `occurrence-analysis` | `RewriteH LCore` | :microphone: :speaker: |
+| `lint-expr` | `TransformH LCoreTC String` | :microphone: :speaker: |
+| `lint-module` | `TransformH LCoreTC String` | :microphone: :speaker: |
+| `lint` | `TransformH LCoreTC String` | :microphone: :speaker: |
 | `load-lemma-library` | `HermitName -> TransformH LCore String` | |
 | `load-lemma-library` | `HermitName -> LemmaName -> TransformH LCore String` | |
-| `inject-dependency` | `String -> TransformH LCore ()` | |
+| `inject-dependency` | `String -> TransformH LCore ()` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Induction`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Induction.hs)
 
