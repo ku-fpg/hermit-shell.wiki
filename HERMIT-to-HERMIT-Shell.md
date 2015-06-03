@@ -536,7 +536,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `command-line` | | |
 | `set-window` | `ShellEffect` | :microphone: :speaker: |
 | `top` | `KernelEffect` | :microphone: :speaker: |
-| `log` | | |
+| `log` | `QueryFun` | :microphone: :speaker: |
 | `back` | | |
 | `step` | | |
 | `goto` | | |
