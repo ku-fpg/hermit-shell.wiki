@@ -531,11 +531,11 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `gc` | | |
 | `gc` | | |
 | `display` | | |
-| `up` | `KernelEffect` | :microphone: :speaker: |
+| `up` | `KernelEffect` | :speaker: |
 | `navigate` | | |
 | `command-line` | | |
 | `set-window` | `ShellEffect` | :microphone: :speaker: |
-| `top` | `KernelEffect` | :microphone: :speaker: |
+| `top` | `KernelEffect` | :speaker: |
 | `log` | `QueryFun` | :microphone: :speaker: |
 | `back` | `ShellEffect` | :microphone: :speaker: |
 | `step` | `ShellEffect` | :microphone: :speaker: |
