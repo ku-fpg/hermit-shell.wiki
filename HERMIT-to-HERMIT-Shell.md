@@ -466,9 +466,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `ww-factorisation-unsafe` | `String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
-| `ww-split-unsafe` | `String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
-| `ww-split-static-arg-unsafe` | | |
+| `ww-factorisation-unsafe` | | |
+| `ww-split-unsafe` | | |
 | `ww-assumption-B` | | |
 | `ww-assumption-A-unsafe` | | |
 | `ww-assumption-C-unsafe` | | |
@@ -483,8 +482,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `ww-result-factorisation` | | |
-| `ww-result-factorisation-unsafe` | | |
+| `ww-result-factorisation` | `String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
+| `ww-result-factorisation-unsafe` | `String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
+| `ww-split-static-arg-unsafe` | | |
 | `ww-result-split` | | |
 | `ww-result-split-unsafe` | | |
 | `ww-result-split-static-arg` | | |
@@ -537,11 +537,11 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `gc` | | |
 | `gc` | | |
 | `display` | | |
-| `up` | `KernelEffect` | :speaker: |
+| `up` | `KernelEffect` | :microphone: :speaker: |
 | `navigate` | | |
 | `command-line` | | |
 | `set-window` | `ShellEffect` | :microphone: :speaker: |
-| `top` | `KernelEffect` | :speaker: |
+| `top` | `KernelEffect` | :microphone: :speaker: |
 | `log` | `QueryFun` | :microphone: :speaker: |
 | `back` | `ShellEffect` | :microphone: :speaker: |
 | `step` | `ShellEffect` | :microphone: :speaker: |
@@ -565,8 +565,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `set-pp-uniques` | `Bool -> ShellEffect` | :microphone: :speaker: |
 | `{` | `KernelEffect` | :speaker: |
 | `}` | `KernelEffect` | :speaker: |
-| `load` | `String -> String -> ScriptEffect` | :speaker: |
-| `load-and-run` | `String -> ScriptEffect` | :speaker: |
+| `load` | `String -> String -> ScriptEffect` | :microphone: :speaker: |
+| `load-and-run` | `String -> ScriptEffect` | :microphone: :speaker: |
 | `save` | | |
 | `save-verbose` | | |
 | `save-script` | | |
