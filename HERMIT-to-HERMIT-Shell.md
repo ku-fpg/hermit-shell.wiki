@@ -543,24 +543,24 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `goto` | | |
 | `tag` | `String -> ShellEffect` | :microphone: :speaker: |
 | `diff` | `AST -> AST -> QueryFun` | :microphone: :speaker: |
-| `set-pp-diffonly` | | |
-| `set-fail-hard` | | |
-| `set-auto-corelint` | | |
-| `set-pp` | | |
+| `set-pp-diffonly` | `Bool -> ShellEffect` | :microphone: :speaker: |
+| `set-fail-hard` | `Bool -> ShellEffect` | :microphone: :speaker: |
+| `set-auto-corelint` | `Bool -> ShellEffect` | :microphone: :speaker: |
+| `set-pp` | `String -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-renderer` | | |
 | `set-pp-renderer` | | |
 | `dump` | | |
 | `dump` | | |
 | `dump-lemma` | `LemmaName -> FilePath -> PrettyPrinter -> String -> Int -> TransformH LCoreTC ()` | |
 | `dump-lemma` | `PrettyPrinter -> LemmaName -> FilePath -> String -> Int -> TransformH LCoreTC ()` | |
-| `set-pp-width` | | |
-| `set-pp-type` | | |
-| `set-pp-coercion` | | |
-| `set-pp-uniques` | | |
-| `{` | | |
-| `}` | | |
-| `load` | | |
-| `load-and-run` | | |
+| `set-pp-width` | `Int -> ShellEffect` | :microphone: :speaker: |
+| `set-pp-type` | `PpType -> ShellEffect` | :microphone: :speaker: |
+| `set-pp-coercion` | `PpType -> ShellEffect` | :microphone: :speaker: |
+| `set-pp-uniques` | `Bool -> ShellEffect` | :microphone: :speaker: |
+| `{` | `KernelEffect` | :speaker: |
+| `}` | `KernelEffect` | :speaker: |
+| `load` | `String -> String -> ScriptEffect` | :speaker: |
+| `load-and-run` | `String -> ScriptEffect` | :speaker: |
 | `save` | | |
 | `save-verbose` | | |
 | `save-script` | | |
