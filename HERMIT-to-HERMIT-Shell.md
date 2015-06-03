@@ -479,16 +479,21 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `ww-generate-fusion-unsafe` | `TransformH LCore ()` | |
 | `ww-fusion` | `BiRewriteH LCore` | |
 
-### [`HERMIT.Dictionary.WorkerWrapper/FixResult`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper/FixResult.hs)
+### [`HERMIT.Dictionary.WorkerWrapper.FixResult`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-FixResult.hs)
 
 | Name | Type | Done |
 |------|-----:|------|
 | `ww-result-factorisation` | | |
 | `ww-result-factorisation-unsafe` | | |
+| `ww-result-split` | | |
 | `ww-result-split-unsafe` | | |
+| `ww-result-split-static-arg` | | |
 | `ww-result-split-static-arg-unsafe` | | |
+| `ww-result-assumption-A` | | |
 | `ww-result-assumption-B` | | |
+| `ww-result-assumption-C` | | |
 | `ww-result-assumption-A-unsafe` | | |
+| `ww-result-assumption-B-unsafe` | | |
 | `ww-result-assumption-C-unsafe` | | |
 | `ww-result-AssA-to-AssB` | `RewriteH LCore -> RewriteH LCore` | |
 | `ww-result-AssB-to-AssC` | `RewriteH LCore -> RewriteH LCore` | |
