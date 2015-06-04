@@ -210,7 +210,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `case-elim-merge-alts` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-fold-binder` | `RewriteH LCore` | :microphone: :speaker: |
 
-### [`HERMIT.Dictionary.Local.Case`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Cast.html)
+### [`HERMIT.Dictionary.Local.Cast`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Cast.html)
 
 | Name | Type | Done |
 |------|-----:|------|
