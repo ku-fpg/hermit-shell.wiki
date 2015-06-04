@@ -179,36 +179,36 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `case-float-app` | `RewriteH LCore` | |
+| `case-float-app` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-float-arg` | `RewriteH LCore -> RewriteH LCore` | |
 | `case-float-arg` | `CoreString -> RewriteH LCore -> RewriteH LCore` | |
 | `case-float-arg-unsafe` | `CoreString -> RewriteH LCore` | |
 | `case-float-arg-unsafe` | `LemmaName -> RewriteH LCore` | |
-| `case-float-arg-lemma` | `LemmaName -> RewriteH LCore` | |
-| `case-float-case` | `RewriteH LCore` | |
-| `case-float-cast` | `RewriteH LCore` | |
-| `case-float-let` | `RewriteH LCore` | |
-| `case-float` | `RewriteH LCore` | |
-| `case-float-in` | `RewriteH LCore` | |
-| `case-float-in-args` | `RewriteH LCore` | |
-| `case-reduce` | `RewriteH LCore` | |
-| `case-reduce-datacon` | `RewriteH LCore` | |
-| `case-reduce-literal` | `RewriteH LCore` | |
-| `case-reduce-unfold` | `RewriteH LCore` | |
+| `case-float-arg-lemma` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `case-float-case` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-float-cast` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-float-let` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-float` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-float-in` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-float-in-args` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-reduce` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-reduce-datacon` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-reduce-literal` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-reduce-unfold` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-split` | `OccurrenceName -> RewriteH LCore` | |
 | `case-split` | `CoreString -> RewriteH LCore` | |
 | `case-split-inline` | `OccurrenceName -> RewriteH LCore` | |
 | `case-split-inline` | `CoreString -> RewriteH LCore` | |
-| `case-intro-seq` | `String -> RewriteH LCore` | |
-| `case-elim-seq` | `RewriteH LCore` | |
-| `case-inline-alternative` | `RewriteH LCore` | |
-| `case-inline-scrutinee` | `RewriteH LCore` | |
-| `case-merge-alts` | `RewriteH LCore` | |
-| `case-merge-alts-with-binder` | `RewriteH LCore` | |
-| `case-elim` | `RewriteH LCore` | |
-| `case-elim-inline-scrutinee` | `RewriteH LCore` | |
-| `case-elim-merge-alts` | `RewriteH LCore` | |
-| `case-fold-binder` | `RewriteH LCore` | |
+| `case-intro-seq` | `String -> RewriteH LCore` | :microphone: :speaker: |
+| `case-elim-seq` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-inline-alternative` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-inline-scrutinee` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-merge-alts` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-merge-alts-with-binder` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-elim` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-elim-inline-scrutinee` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-elim-merge-alts` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-fold-binder` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Local.Let`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Let.html)
 
