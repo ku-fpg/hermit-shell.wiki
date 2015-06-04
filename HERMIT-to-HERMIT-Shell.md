@@ -445,11 +445,11 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `intro-ww-assumption-A` | | |
-| `intro-ww-assumption-B` | | |
-| `intro-ww-assumption-C` | | |
-| `split-1-beta` | `CoreString -> RewriteH LCore` | |
-| `split-2-beta` | `CoreString -> RewriteH LCore` | |
+| `intro-ww-assumption-A` | | :microphone: :speaker: |
+| `intro-ww-assumption-B` | | :microphone: :speaker: |
+| `intro-ww-assumption-C` | | :microphone: :speaker: |
+| `split-1-beta` | `CoreString -> RewriteH LCore` | :microphone: :speaker: |
+| `split-2-beta` | `CoreString -> RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.WorkerWrapper.Fix`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-Fix.html)
 
