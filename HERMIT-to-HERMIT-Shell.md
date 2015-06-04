@@ -210,6 +210,18 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `case-elim-merge-alts` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-fold-binder` | `RewriteH LCore` | :microphone: :speaker: |
 
+### [`HERMIT.Dictionary.Local.Case`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Cast.html)
+
+| Name | Type | Done |
+|------|-----:|------|
+| `cast-elim` | `RewriteH LCore` | |
+| `cast-elim-refl` | `RewriteH LCore` | |
+| `cast-elim-sym` | `RewriteH LCore` | |
+| `cast-elim-sym-plus` | `RewriteH LCore` | |
+| `cast-float-app` | `RewriteH LCore` | |
+| `cast-float-lam` | `RewriteH LCore` | |
+| `cast-elim-unsafe` | `RewriteH LCore` | |
+
 ### [`HERMIT.Dictionary.Local.Let`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Let.html)
 
 | Name | Type | Done |
