@@ -209,13 +209,6 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `case-elim-inline-scrutinee` | `RewriteH LCore` | |
 | `case-elim-merge-alts` | `RewriteH LCore` | |
 | `case-fold-binder` | `RewriteH LCore` | |
-| `cast-elim` | `RewriteH LCore` | |
-| `cast-elim-refl` | `RewriteH LCore` | |
-| `cast-elim-sym` | `RewriteH LCore` | |
-| `cast-elim-sym-plus` | `RewriteH LCore` | |
-| `cast-float-app` | `RewriteH LCore` | |
-| `cast-float-lam` | `RewriteH LCore` | |
-| `cast-elim-unsafe` | `RewriteH LCore` | |
 
 ### [`HERMIT.Dictionary.Local.Let`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Let.html)
 
