@@ -455,17 +455,17 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `ww-factorisation-unsafe` | | |
-| `ww-split-unsafe` | | |
-| `ww-assumption-B` | | |
-| `ww-assumption-A-unsafe` | | |
-| `ww-assumption-C-unsafe` | | |
-| `ww-AssA-to-AssB` | `RewriteH LCore -> RewriteH LCore` | |
-| `ww-AssB-to-AssC` | `RewriteH LCore -> RewriteH LCore` | |
-| `ww-AssA-to-AssC` | `RewriteH LCore -> RewriteH LCore` | |
-| `ww-generate-fusion` | `RewriteH LCore -> TransformH LCore ()` | |
-| `ww-generate-fusion-unsafe` | `TransformH LCore ()` | |
-| `ww-fusion` | `BiRewriteH LCore` | |
+| `ww-factorisation-unsafe` | | :microphone: :speaker: |
+| `ww-split-unsafe` | | :microphone: :speaker: |
+| `ww-assumption-B` | | :microphone: :speaker: |
+| `ww-assumption-A-unsafe` | | :microphone: :speaker: |
+| `ww-assumption-C-unsafe` | | :microphone: :speaker: |
+| `ww-AssA-to-AssB` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-AssB-to-AssC` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-AssA-to-AssC` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-generate-fusion` | `RewriteH LCore -> TransformH LCore ()` | :microphone: :speaker: |
+| `ww-generate-fusion-unsafe` | `TransformH LCore ()` | :microphone: :speaker: |
+| `ww-fusion` | `BiRewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.WorkerWrapper.FixResult`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-FixResult.html)
 
