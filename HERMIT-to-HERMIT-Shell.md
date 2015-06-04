@@ -433,12 +433,12 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `beta-reduce-plus` | `RewriteH LCore` | |
+| `beta-reduce-plus` | `RewriteH LCore` | :microphone: :speaker: |
 | `unfold` | `RewriteH LCore` | |
 | `unfold` | `OccurrenceName -> RewriteH LCore` | |
 | `unfold` | `[OccurrenceName] -> RewriteH LCore` | |
-| `unfold-saturated` | `RewriteH LCore` | |
-| `specialize` | `RewriteH LCore` | |
+| `unfold-saturated` | `RewriteH LCore` | :microphone: :speaker: |
+| `specialize` | `RewriteH LCore` | :microphone: :speaker: |
 | `unsafe-replace` | `CoreString -> RewriteH LCore` | |
 
 ### [`HERMIT.Dictionary.WorkerWrapper.Common`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-Common.html)
