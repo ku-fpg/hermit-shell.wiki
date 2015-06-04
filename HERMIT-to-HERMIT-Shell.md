@@ -257,15 +257,15 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `beta-reduce` | `RewriteH LCore` | |
-| `beta-expand` | `RewriteH LCore` | |
-| `eta-reduce` | `RewriteH LCore` | |
-| `eta-expand` | `String -> RewriteH LCore` | |
-| `flatten-module` | `RewriteH LCore` | |
-| `flatten-program` | `RewriteH LCore` | |
-| `abstract` | `OccurrenceName -> RewriteH LCore` | |
-| `push` | `String -> RewriteH LCore -> RewriteH LCore` | |
-| `push-unsafe` | `String -> RewriteH LCore` | |
+| `beta-reduce` | `RewriteH LCore` | :microphone: :speaker: |
+| `beta-expand` | `RewriteH LCore` | :microphone: :speaker: |
+| `eta-reduce` | `RewriteH LCore` | :microphone: :speaker: |
+| `eta-expand` | `String -> RewriteH LCore` | :microphone: :speaker: |
+| `flatten-module` | `RewriteH LCore` | :microphone: :speaker: |
+| `flatten-program` | `RewriteH LCore` | :microphone: :speaker: |
+| `abstract` | `OccurrenceName -> RewriteH LCore` | :microphone: :speaker: |
+| `push` | `String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `push-unsafe` | `String -> RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Navigation.Crumbs`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Navigation-Crumbs.html)
 
