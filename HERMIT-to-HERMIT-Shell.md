@@ -454,7 +454,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `split-1-beta` | `CoreString -> RewriteH LCore` | |
 | `split-2-beta` | `CoreString -> RewriteH LCore` | |
 
-### [`HERMIT.Dictionary.WorkerWrapper.Fix`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper.Fix.hs)
+### [`HERMIT.Dictionary.WorkerWrapper.Fix`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-Fix.html)
 
 | Name | Type | Done |
 |------|-----:|------|
