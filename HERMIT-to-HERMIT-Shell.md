@@ -172,8 +172,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `nonrec-to-rec` | `RewriteH LCore` | |
-| `rec-to-nonrec` | `RewriteH LCore` | |
+| `nonrec-to-rec` | `RewriteH LCore` | :microphone: :speaker: |
+| `rec-to-nonrec` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Local.Case`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Case.html)
 
