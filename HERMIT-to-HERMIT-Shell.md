@@ -214,32 +214,32 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `let-subst` | `RewriteH LCore` | |
-| `let-subst-safe` | `RewriteH LCore` | |
-| `let-nonrec-subst-safe` | `RewriteH LCore` | |
-| `let-intro` | `String -> RewriteH LCore` | |
-| `let-intro-unfolding` | `HermitName -> RewriteH LCore` | |
-| `let-elim` | `RewriteH LCore` | |
-| `let-float-app` | `RewriteH LCore` | |
-| `let-float-arg` | `RewriteH LCore` | |
-| `let-float-lam` | `RewriteH LCore` | |
-| `let-float-let` | `RewriteH LCore` | |
-| `let-float-case` | `RewriteH LCore` | |
-| `let-float-case-alt` | `RewriteH LCore` | |
-| `let-float-case-alt` | `Int -> RewriteH LCore` | |
-| `let-float-cast` | `RewriteH LCore` | |
-| `let-float-top` | `RewriteH LCore` | |
-| `let-float` | `RewriteH LCore` | |
-| `let-to-case` | `RewriteH LCore` | |
-| `let-float-in` | `RewriteH LCore` | |
-| `let-float-in-app` | `RewriteH LCore` | |
-| `let-float-in-case` | `RewriteH LCore` | |
-| `let-float-in-lam` | `RewriteH LCore` | |
+| `let-subst` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-subst-safe` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-nonrec-subst-safe` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-intro` | `String -> RewriteH LCore` | :microphone: :speaker: |
+| `let-intro-unfolding` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
+| `let-elim` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-app` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-arg` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-lam` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-let` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-case` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-case-alt` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-case-alt` | `Int -> RewriteH LCore` | :microphone: :speaker: |
+| `let-float-cast` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-top` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-to-case` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-in` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-in-app` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-in-case` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-float-in-lam` | `RewriteH LCore` | :microphone: :speaker: |
 | `reorder-lets` | `[String] -> RewriteH LCore` | |
-| `let-tuple` | `String -> RewriteH LCore` | |
-| `prog-bind-elim` | `RewriteH LCore` | |
-| `prog-bind-nonrec-elim` | `RewriteH LCore` | |
-| `prog-bind-rec-elim` | `RewriteH LCore` | |
+| `let-tuple` | `String -> RewriteH LCore` | :microphone: :speaker: |
+| `prog-bind-elim` | `RewriteH LCore` | :microphone: :speaker: |
+| `prog-bind-nonrec-elim` | `RewriteH LCore` | :microphone: :speaker: |
+| `prog-bind-rec-elim` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Local`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local.html)
 
