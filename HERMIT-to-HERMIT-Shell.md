@@ -271,56 +271,56 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `prog` | | |
-| `prog-head` | | |
-| `prog-tail` | | |
-| `nonrec-rhs` | | |
-| `rec-def` | | |
-| `def-rhs` | | |
-| `app-fun` | | |
-| `app-arg` | | |
-| `lam-body` | | |
-| `let-bind` | | |
-| `let-body` | | |
-| `case-expr` | | |
-| `case-type` | | |
-| `case-alt` | | |
-| `cast-expr` | | |
-| `cast-co` | | |
-| `tick-expr` | | |
-| `alt-rhs` | | |
-| `type` | | |
-| `coercion` | | |
-| `appTy-fun` | | |
-| `appTy-arg` | | |
-| `tyCon-arg` | | |
-| `fun-dom` | | |
-| `fun-cod` | | |
-| `forall-body` | | |
-| `refl-type` | | |
-| `coCon-arg` | | |
-| `appCo-fun` | | |
-| `appCo-arg` | | |
-| `coForall-body` | | |
-| `axiom-inst` | | |
-| `unsafe-left` | | |
-| `unsafe-right` | | |
-| `sym-co` | | |
-| `trans-left` | | |
-| `trans-right` | | |
-| `nth-co` | | |
-| `inst-co` | | |
-| `inst-type` | | |
-| `lr-co` | | |
-| `forall-body` | | |
-| `conj-lhs` | | |
-| `conj-rhs` | | |
-| `disj-lhs` | | |
-| `disj-rhs` | | |
-| `antecedent` | | |
-| `consequent` | | |
-| `eq-lhs` | | |
-| `eq-rhs` | | |
+| `prog` | `Crumb` | |
+| `prog-head` | `Crumb` | |
+| `prog-tail` | `Crumb` | |
+| `nonrec-rhs` | `Crumb` | |
+| `rec-def` | `Crumb` | |
+| `def-rhs` | `Crumb` | |
+| `app-fun` | `Crumb` | |
+| `app-arg` | `Crumb` | |
+| `lam-body` | `Crumb` | |
+| `let-bind` | `Crumb` | |
+| `let-body` | `Crumb` | |
+| `case-expr` | `Crumb` | |
+| `case-type` | `Crumb` | |
+| `case-alt` | `Crumb` | |
+| `cast-expr` | `Crumb` | |
+| `cast-co` | `Crumb` | |
+| `tick-expr` | `Crumb` | |
+| `alt-rhs` | `Crumb` | |
+| `type` | `Crumb` | |
+| `coercion` | `Crumb` | |
+| `appTy-fun` | `Crumb` | |
+| `appTy-arg` | `Crumb` | |
+| `tyCon-arg` | `Crumb` | |
+| `fun-dom` | `Crumb` | |
+| `fun-cod` | `Crumb` | |
+| `forall-body` | `Crumb` | |
+| `refl-type` | `Crumb` | |
+| `coCon-arg` | `Crumb` | |
+| `appCo-fun` | `Crumb` | |
+| `appCo-arg` | `Crumb` | |
+| `coForall-body` | `Crumb` | |
+| `axiom-inst` | `Crumb` | |
+| `unsafe-left` | `Crumb` | |
+| `unsafe-right` | `Crumb` | |
+| `sym-co` | `Crumb` | |
+| `trans-left` | `Crumb` | |
+| `trans-right` | `Crumb` | |
+| `nth-co` | `Crumb` | |
+| `inst-co` | `Crumb` | |
+| `inst-type` | `Crumb` | |
+| `lr-co` | `Crumb` | |
+| `forall-body` | `Crumb` | |
+| `conj-lhs` | `Crumb` | |
+| `conj-rhs` | `Crumb` | |
+| `disj-lhs` | `Crumb` | |
+| `disj-rhs` | `Crumb` | |
+| `antecedent` | `Crumb` | |
+| `consequent` | `Crumb` | |
+| `eq-lhs` | `Crumb` | |
+| `eq-rhs` | `Crumb` | |
 
 ### [`HERMIT.Dictionary.Navigation`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Navigation.html)
 
