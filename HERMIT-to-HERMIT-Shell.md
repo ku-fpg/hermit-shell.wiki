@@ -214,13 +214,13 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `cast-elim` | `RewriteH LCore` | |
-| `cast-elim-refl` | `RewriteH LCore` | |
-| `cast-elim-sym` | `RewriteH LCore` | |
-| `cast-elim-sym-plus` | `RewriteH LCore` | |
-| `cast-float-app` | `RewriteH LCore` | |
-| `cast-float-lam` | `RewriteH LCore` | |
-| `cast-elim-unsafe` | `RewriteH LCore` | |
+| `cast-elim` | `RewriteH LCore` | :microphone: :speaker: |
+| `cast-elim-refl` | `RewriteH LCore` | :microphone: :speaker: |
+| `cast-elim-sym` | `RewriteH LCore` | :microphone: :speaker: |
+| `cast-elim-sym-plus` | `RewriteH LCore` | :microphone: :speaker: |
+| `cast-float-app` | `RewriteH LCore` | :microphone: :speaker: |
+| `cast-float-lam` | `RewriteH LCore` | :microphone: :speaker: |
+| `cast-elim-unsafe` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Local.Let`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Let.html)
 
