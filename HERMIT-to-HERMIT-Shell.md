@@ -413,17 +413,17 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `show-rules` | `TransformH LCoreTC String` | |
-| `show-rule` | `PrettyPrinter -> RuleName -> TransformH LCoreTC DocH` | |
-| `fold-rule` | `RuleName -> RewriteH LCore` | |
-| `fold-rules` | `[RuleName] -> RewriteH LCore` | |
-| `unfold-rule` | `RuleName -> RewriteH LCore` | |
-| `unfold-rule-unsafe` | `RuleName -> RewriteH LCore` | |
-| `unfold-rules` | `[RuleName] -> RewriteH LCore` | |
-| `unfold-rules-unsafe` | `[RuleName] -> RewriteH LCore` | |
-| `rule-to-lemma` | `PrettyPrinter -> RuleName -> TransformH LCore DocH` | |
-| `spec-constr` | `RewriteH LCore` | |
-| `specialise` | `RewriteH LCore` | |
+| `show-rules` | `TransformH LCoreTC String` | :microphone: :speaker: |
+| `show-rule` | `PrettyPrinter -> RuleName -> TransformH LCoreTC DocH` | :microphone: :speaker: |
+| `fold-rule` | `RuleName -> RewriteH LCore` | :microphone: :speaker: |
+| `fold-rules` | `[RuleName] -> RewriteH LCore` | :microphone: :speaker: |
+| `unfold-rule` | `RuleName -> RewriteH LCore` | :microphone: :speaker: |
+| `unfold-rule-unsafe` | `RuleName -> RewriteH LCore` | :microphone: :speaker: |
+| `unfold-rules` | `[RuleName] -> RewriteH LCore` | :microphone: :speaker: |
+| `unfold-rules-unsafe` | `[RuleName] -> RewriteH LCore` | :microphone: :speaker: |
+| `rule-to-lemma` | `PrettyPrinter -> RuleName -> TransformH LCore DocH` | :microphone: :speaker: |
+| `spec-constr` | `RewriteH LCore` | :microphone: :speaker: |
+| `specialise` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Undefined`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Undefined.html)
 
