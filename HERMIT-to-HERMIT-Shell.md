@@ -191,7 +191,6 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `case-float` | `RewriteH LCore` | |
 | `case-float-in` | `RewriteH LCore` | |
 | `case-float-in-args` | `RewriteH LCore` | |
-| `case-float-in-app` | `RewriteH LCore` | |
 | `case-reduce` | `RewriteH LCore` | |
 | `case-reduce-datacon` | `RewriteH LCore` | |
 | `case-reduce-literal` | `RewriteH LCore` | |
