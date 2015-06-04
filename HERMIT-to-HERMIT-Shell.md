@@ -476,23 +476,23 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `ww-result-factorisation` | `String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
 | `ww-result-factorisation-unsafe` | `String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
-| `ww-split-static-arg-unsafe` | | |
-| `ww-result-split` | | |
-| `ww-result-split-unsafe` | | |
-| `ww-result-split-static-arg` | | |
-| `ww-result-split-static-arg-unsafe` | | |
-| `ww-result-assumption-A` | | |
-| `ww-result-assumption-B` | | |
-| `ww-result-assumption-C` | | |
-| `ww-result-assumption-A-unsafe` | | |
-| `ww-result-assumption-B-unsafe` | | |
-| `ww-result-assumption-C-unsafe` | | |
-| `ww-result-AssA-to-AssB` | `RewriteH LCore -> RewriteH LCore` | |
-| `ww-result-AssB-to-AssC` | `RewriteH LCore -> RewriteH LCore` | |
-| `ww-result-AssA-to-AssC` | `RewriteH LCore -> RewriteH LCore` | |
-| `ww-result-generate-fusion` | `RewriteH LCore -> TransformH LCore ()` | |
-| `ww-result-generate-fusion-unsafe` | `TransformH LCore ()` | |
-| `ww-result-fusion` | `BiRewriteH LCore` | |
+| `ww-split-static-arg-unsafe` | | :microphone: :speaker: |
+| `ww-result-split` | | :microphone: :speaker: |
+| `ww-result-split-unsafe` | | :microphone: :speaker: |
+| `ww-result-split-static-arg` | | :microphone: :speaker: |
+| `ww-result-split-static-arg-unsafe` | | :microphone: :speaker: |
+| `ww-result-assumption-A` | | :microphone: :speaker: |
+| `ww-result-assumption-B` | | :microphone: :speaker: |
+| `ww-result-assumption-C` | | :microphone: :speaker: |
+| `ww-result-assumption-A-unsafe` | | :microphone: :speaker: |
+| `ww-result-assumption-B-unsafe` | | :microphone: :speaker: |
+| `ww-result-assumption-C-unsafe` | | :microphone: :speaker: |
+| `ww-result-AssA-to-AssB` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-AssB-to-AssC` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-AssA-to-AssC` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-generate-fusion` | `RewriteH LCore -> TransformH LCore ()` | :microphone: :speaker: |
+| `ww-result-generate-fusion-unsafe` | `TransformH LCore ()` | :microphone: :speaker: |
+| `ww-result-fusion` | `BiRewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.PrettyPrinter.AST`](https://hackage.haskell.org/package/hermit/docs/HERMIT-PrettyPrinter-AST.html)
 
