@@ -429,17 +429,17 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `replace-current-expr-with-undefined` | `RewriteH LCore` | |
-| `replace-id-with-undefined` | `HermitName -> RewriteH LCore` | |
-| `error-to-undefined` | `RewriteH LCore` | |
-| `is-undefined-val` | `TransformH LCore ()` | |
-| `undefined-expr` | `RewriteH LCore` | |
-| `undefined-app` | `RewriteH LCore` | |
-| `undefined-lam` | `RewriteH LCore` | |
-| `undefined-let` | `RewriteH LCore` | |
-| `undefined-case` | `RewriteH LCore` | |
-| `undefined-cast` | `RewriteH LCore` | |
-| `undefined-tick` | `RewriteH LCore` | |
+| `replace-current-expr-with-undefined` | `RewriteH LCore` | :microphone: :speaker: |
+| `replace-id-with-undefined` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
+| `error-to-undefined` | `RewriteH LCore` | :microphone: :speaker: |
+| `is-undefined-val` | `TransformH LCore ()` | :microphone: :speaker: |
+| `undefined-expr` | `RewriteH LCore` | :microphone: :speaker: |
+| `undefined-app` | `RewriteH LCore` | :microphone: :speaker: |
+| `undefined-lam` | `RewriteH LCore` | :microphone: :speaker: |
+| `undefined-let` | `RewriteH LCore` | :microphone: :speaker: |
+| `undefined-case` | `RewriteH LCore` | :microphone: :speaker: |
+| `undefined-cast` | `RewriteH LCore` | :microphone: :speaker: |
+| `undefined-tick` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Unfold`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Unfold.html)
 
