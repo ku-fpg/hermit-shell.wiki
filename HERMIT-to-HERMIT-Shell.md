@@ -217,11 +217,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `let-subst` | `RewriteH LCore` | |
 | `let-subst-safe` | `RewriteH LCore` | |
 | `let-nonrec-subst-safe` | `RewriteH LCore` | |
-| `safe-let-subst-plus` | `RewriteH LCore` | |
 | `let-intro` | `String -> RewriteH LCore` | |
 | `let-intro-unfolding` | `HermitName -> RewriteH LCore` | |
 | `let-elim` | `RewriteH LCore` | |
-| `let-constructor-reuse` | `RewriteH LCore` | |
 | `let-float-app` | `RewriteH LCore` | |
 | `let-float-arg` | `RewriteH LCore` | |
 | `let-float-lam` | `RewriteH LCore` | |
@@ -233,7 +231,6 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `let-float-top` | `RewriteH LCore` | |
 | `let-float` | `RewriteH LCore` | |
 | `let-to-case` | `RewriteH LCore` | |
-| `let-to-case-unbox` | `RewriteH LCore` | |
 | `let-float-in` | `RewriteH LCore` | |
 | `let-float-in-app` | `RewriteH LCore` | |
 | `let-float-in-case` | `RewriteH LCore` | |
