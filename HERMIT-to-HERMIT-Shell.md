@@ -485,17 +485,17 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `ww-result-factorisation` | `String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
 | `ww-result-factorisation-unsafe` | `String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
-| `ww-split-static-arg-unsafe` | | :microphone: :speaker: |
-| `ww-result-split` | | :microphone: :speaker: |
-| `ww-result-split-unsafe` | | :microphone: :speaker: |
-| `ww-result-split-static-arg` | | :microphone: :speaker: |
-| `ww-result-split-static-arg-unsafe` | | :microphone: :speaker: |
-| `ww-result-assumption-A` | | :microphone: :speaker: |
-| `ww-result-assumption-B` | | :microphone: :speaker: |
-| `ww-result-assumption-C` | | :microphone: :speaker: |
-| `ww-result-assumption-A-unsafe` | | :microphone: :speaker: |
-| `ww-result-assumption-B-unsafe` | | :microphone: :speaker: |
-| `ww-result-assumption-C-unsafe` | | :microphone: :speaker: |
+| `ww-split-static-arg-unsafe` | Int -> [Int] -> String -> String -> RewriteH LCore -> RewriteH LCore | :microphone: :speaker: |
+| `ww-result-split` | `String -> String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-split-unsafe` | `String -> String -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-split-static-arg` | `Int -> [Int] -> String -> String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-split-static-arg-unsafe` | `Int -> [Int] -> String -> String -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-assumption-A` | `String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
+| `ww-result-assumption-B` | `String -> String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
+| `ww-result-assumption-C` | `String -> String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
+| `ww-result-assumption-A-unsafe` | `String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
+| `ww-result-assumption-B-unsafe` | `String -> String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
+| `ww-result-assumption-C-unsafe` | `String -> String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
 | `ww-result-AssA-to-AssB` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `ww-result-AssB-to-AssC` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `ww-result-AssA-to-AssC` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
