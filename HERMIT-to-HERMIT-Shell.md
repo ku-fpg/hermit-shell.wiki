@@ -326,16 +326,16 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `rhs-of` | `RhsOfName -> TransformH LCoreTC LocalPathH` | |
-| `binding-group-of` | `String -> TransformH LCoreTC LocalPathH` | |
+| `rhs-of` | `RhsOfName -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
+| `binding-group-of` | `String -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
 | `binding-of` | `BindingName -> TransformH LCoreTC LocalPathH` | :white_check_mark: |
-| `occurrence-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | |
-| `application-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | |
+| `occurrence-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
+| `application-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
 | `consider` | `Considerable -> TransformH LCore LocalPathH` | |
-| `arg` | `Int -> TransformH LCore LocalPathH` | |
-| `lams-body` | `TransformH LCore LocalPathH` | |
-| `lets-body` | `TransformH LCore LocalPathH` | |
-| `prog-end` | `TransformH LCore LocalPathH` | |
+| `arg` | `Int -> TransformH LCore LocalPathH` | :microphone: :speaker: |
+| `lams-body` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
+| `lets-body` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
+| `prog-end` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
 | `parent-of` | `TransformH LCore LocalPathH -> TransformH LCore LocalPathH` | |
 | `parent-of` | `TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH` | |
 
