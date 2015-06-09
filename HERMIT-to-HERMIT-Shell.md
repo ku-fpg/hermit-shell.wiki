@@ -343,8 +343,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `var` | `String -> TransformH LCore ()` | |
-| `nonrec-intro` | `String -> CoreString -> RewriteH LCore` | |
+| `var` | `String -> TransformH LCore ()` | :microphone: :speaker: |
+| `nonrec-intro` | `String -> CoreString -> RewriteH LCore` | :microphone: :speaker: |
 
 
 ### [`HERMIT.Dictionary.Query`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Query.html)
