@@ -46,8 +46,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `simplify` | `RewriteH LCore` | :microphone: :speaker: |
 | `bash` | `RewriteH LCore` | :microphone: :speaker: |
 | `smash` | `RewriteH LCore` | :microphone: :speaker: |
-| `bash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | |
-| `smash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | |
+| `bash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | :microphone: :speaker: |
+| `smash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | :microphone: :speaker: |
 | `bash-debug` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Debug`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Debug.html)
