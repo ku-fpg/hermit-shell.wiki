@@ -271,56 +271,56 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `prog` | `Crumb` | |
-| `prog-head` | `Crumb` | |
-| `prog-tail` | `Crumb` | |
-| `nonrec-rhs` | `Crumb` | |
-| `rec-def` | `Crumb` | |
-| `def-rhs` | `Crumb` | |
-| `app-fun` | `Crumb` | |
-| `app-arg` | `Crumb` | |
-| `lam-body` | `Crumb` | |
-| `let-bind` | `Crumb` | |
-| `let-body` | `Crumb` | |
-| `case-expr` | `Crumb` | |
-| `case-type` | `Crumb` | |
-| `case-alt` | `Crumb` | |
-| `cast-expr` | `Crumb` | |
-| `cast-co` | `Crumb` | |
-| `tick-expr` | `Crumb` | |
-| `alt-rhs` | `Crumb` | |
-| `type` | `Crumb` | |
-| `coercion` | `Crumb` | |
-| `appTy-fun` | `Crumb` | |
-| `appTy-arg` | `Crumb` | |
-| `tyCon-arg` | `Crumb` | |
-| `fun-dom` | `Crumb` | |
-| `fun-cod` | `Crumb` | |
+| `prog` | `Crumb` | :microphone: :speaker: |
+| `prog-head` | `Crumb` | :microphone: :speaker: |
+| `prog-tail` | `Crumb` | :microphone: :speaker: |
+| `nonrec-rhs` | `Crumb` | :microphone: :speaker: |
+| `rec-def` | `Crumb` | :microphone: :speaker: |
+| `def-rhs` | `Crumb` | :microphone: :speaker: |
+| `app-fun` | `Crumb` | :microphone: :speaker: |
+| `app-arg` | `Crumb` | :microphone: :speaker: |
+| `lam-body` | `Crumb` | :microphone: :speaker: |
+| `let-bind` | `Crumb` | :microphone: :speaker: |
+| `let-body` | `Crumb` | :microphone: :speaker: |
+| `case-expr` | `Crumb` | :microphone: :speaker: |
+| `case-type` | `Crumb` | :microphone: :speaker: |
+| `case-alt` | `Crumb` | :microphone: :speaker: |
+| `cast-expr` | `Crumb` | :microphone: :speaker: |
+| `cast-co` | `Crumb` | :microphone: :speaker: |
+| `tick-expr` | `Crumb` | :microphone: :speaker: |
+| `alt-rhs` | `Crumb` | :microphone: :speaker: |
+| `type` | `Crumb` | :microphone: :speaker: |
+| `coercion` | `Crumb` | :microphone: :speaker: |
+| `appTy-fun` | `Crumb` | :microphone: :speaker: |
+| `appTy-arg` | `Crumb` | :microphone: :speaker: |
+| `tyCon-arg` | `Crumb` | :microphone: :speaker: |
+| `fun-dom` | `Crumb` | :microphone: :speaker: |
+| `fun-cod` | `Crumb` | :microphone: :speaker: |
 | `forall-body` | `Crumb` | |
-| `refl-type` | `Crumb` | |
-| `coCon-arg` | `Crumb` | |
-| `appCo-fun` | `Crumb` | |
-| `appCo-arg` | `Crumb` | |
-| `coForall-body` | `Crumb` | |
-| `axiom-inst` | `Crumb` | |
-| `unsafe-left` | `Crumb` | |
-| `unsafe-right` | `Crumb` | |
-| `sym-co` | `Crumb` | |
-| `trans-left` | `Crumb` | |
-| `trans-right` | `Crumb` | |
-| `nth-co` | `Crumb` | |
-| `inst-co` | `Crumb` | |
-| `inst-type` | `Crumb` | |
-| `lr-co` | `Crumb` | |
+| `refl-type` | `Crumb` | :microphone: :speaker: |
+| `coCon-arg` | `Crumb` | :microphone: :speaker: |
+| `appCo-fun` | `Crumb` | :microphone: :speaker: |
+| `appCo-arg` | `Crumb` | :microphone: :speaker: |
+| `coForall-body` | `Crumb` | :microphone: :speaker: |
+| `axiom-inst` | `Crumb` | :microphone: :speaker: |
+| `unsafe-left` | `Crumb` | :microphone: :speaker: |
+| `unsafe-right` | `Crumb` | :microphone: :speaker: |
+| `sym-co` | `Crumb` | :microphone: :speaker: |
+| `trans-left` | `Crumb` | :microphone: :speaker: |
+| `trans-right` | `Crumb` | :microphone: :speaker: |
+| `nth-co` | `Crumb` | :microphone: :speaker: |
+| `inst-co` | `Crumb` | :microphone: :speaker: |
+| `inst-type` | `Crumb` | :microphone: :speaker: |
+| `lr-co` | `Crumb` | :microphone: :speaker: |
 | `forall-body` | `Crumb` | |
-| `conj-lhs` | `Crumb` | |
-| `conj-rhs` | `Crumb` | |
-| `disj-lhs` | `Crumb` | |
-| `disj-rhs` | `Crumb` | |
-| `antecedent` | `Crumb` | |
-| `consequent` | `Crumb` | |
-| `eq-lhs` | `Crumb` | |
-| `eq-rhs` | `Crumb` | |
+| `conj-lhs` | `Crumb` | :microphone: :speaker: |
+| `conj-rhs` | `Crumb` | :microphone: :speaker: |
+| `disj-lhs` | `Crumb` | :microphone: :speaker: |
+| `disj-rhs` | `Crumb` | :microphone: :speaker: |
+| `antecedent` | `Crumb` | :microphone: :speaker: |
+| `consequent` | `Crumb` | :microphone: :speaker: |
+| `eq-lhs` | `Crumb` | :microphone: :speaker: |
+| `eq-rhs` | `Crumb` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Navigation`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Navigation.html)
 
