@@ -247,7 +247,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `let-float-in-app` | `RewriteH LCore` | :microphone: :speaker: |
 | `let-float-in-case` | `RewriteH LCore` | :microphone: :speaker: |
 | `let-float-in-lam` | `RewriteH LCore` | :microphone: :speaker: |
-| `reorder-lets` | `[String] -> RewriteH LCore` | |
+| `reorder-lets` | `[String] -> RewriteH LCore` | :microphone: :speaker: |
 | `let-tuple` | `String -> RewriteH LCore` | :microphone: :speaker: |
 | `prog-bind-elim` | `RewriteH LCore` | :microphone: :speaker: |
 | `prog-bind-nonrec-elim` | `RewriteH LCore` | :microphone: :speaker: |
