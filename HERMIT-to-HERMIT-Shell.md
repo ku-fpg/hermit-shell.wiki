@@ -359,29 +359,29 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `retraction` | `CoreString -> CoreString -> RewriteH LCore -> BiRewriteH LCore` | |
-| `retraction-unsafe` | `CoreString -> CoreString -> BiRewriteH LCore` | |
-| `unshadow-quantified` | `RewriteH LCoreTC` | |
-| `merge-quantifiers` | `RewriteH LCore` | |
-| `float-left` | `RewriteH LCore` | |
-| `float-right` | `RewriteH LCore` | |
-| `conjunct` | `TransformH LCore ()` | |
-| `disjunct` | `TransformH LCore ()` | |
-| `imply` | `TransformH LCore ()` | |
-| `lemma-birewrite` | `LemmaName -> BiRewriteH LCore` | |
-| `lemma-forward` | `LemmaName -> RewriteH LCore` | |
-| `lemma-backward` | `LemmaName -> RewriteH LCore` | |
-| `lemma-consequent` | `LemmaName -> RewriteH LCore` | |
-| `lemma-consequent-birewrite` | `LemmaName -> BiRewriteH LCore` | |
-| `lemma-lhs-intro` | `LemmaName -> RewriteH LCore` | |
-| `lemma-rhs-intro` | `LemmaName -> RewriteH LCore` | |
-| `inst-lemma` | `TransformH LCore ()` | |
-| `inst-dictionaries` | `RewriteH LCore` | |
+| `retraction` | `CoreString -> CoreString -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
+| `retraction-unsafe` | `CoreString -> CoreString -> BiRewriteH LCore` | :microphone: :speaker: |
+| `unshadow-quantified` | `RewriteH LCoreTC` | :microphone: :speaker: |
+| `merge-quantifiers` | `RewriteH LCore` | :microphone: :speaker: |
+| `float-left` | `RewriteH LCore` | :microphone: :speaker: |
+| `float-right` | `RewriteH LCore` | :microphone: :speaker: |
+| `conjunct` | `TransformH LCore ()` | :microphone: :speaker: |
+| `disjunct` | `TransformH LCore ()` | :microphone: :speaker: |
+| `imply` | `TransformH LCore ()` | :microphone: :speaker: |
+| `lemma-birewrite` | `LemmaName -> BiRewriteH LCore` |  :microphone: :speaker: |
+| `lemma-forward` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `lemma-backward` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `lemma-consequent` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `lemma-consequent-birewrite` | `LemmaName -> BiRewriteH LCore` | :microphone: :speaker: |
+| `lemma-lhs-intro` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `lemma-rhs-intro` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `inst-lemma` | `TransformH LCore ()` | :microphone: :speaker: |
+| `inst-dictionaries` | `RewriteH LCore` | :microphone: :speaker: |
 | `abstract-forall` | `String -> CoreString -> RewriteH LCore` | |
 | `abstract-forall` | `String -> RewriteH LCore -> RewriteH LCore` | |
-| `copy-lemma` | `TransformH LCore ()` | |
-| `modify-lemma` | `LemmaName -> RewriteH LCore -> TransformH LCore ()` | |
-| `query-lemma` | `LemmaName -> TransformH LCore String -> TransformH LCore String` | |
+| `copy-lemma` | `TransformH LCore ()` | :microphone: :speaker: |
+| `modify-lemma` | `LemmaName -> RewriteH LCore -> TransformH LCore ()` | :microphone: :speaker: |
+| `query-lemma` | `LemmaName -> TransformH LCore String -> TransformH LCore String` | :microphone: :speaker: |
 | `show-lemma` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | |
 | `show-lemmas` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | |
 | `show-lemmas` | `PrettyPrinter -> PrettyH LCore` | |
@@ -393,11 +393,11 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `rhs` | `RewriteH LCore -> RewriteH LCore` | |
 | `both` | `RewriteH LCore -> RewriteH LCore` | |
 | `both` | `TransformH LCore String -> TransformH LCore String` | |
-| `reflexivity` | `RewriteH LCore` | |
-| `simplify-proof` | `RewriteH LCore` | |
-| `split-antecedent` | `RewriteH LCore` | |
-| `lemma` | `LemmaName -> RewriteH LCore` | |
-| `lemma-unsafe` | `LemmaName -> RewriteH LCore` | |
+| `reflexivity` | `RewriteH LCore` | :microphone: :speaker: |
+| `simplify-lemma` | `RewriteH LCore` | :microphone: :speaker: |
+| `split-antecedent` | `RewriteH LCore` | :microphone: :speaker: |
+| `lemma` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `lemma-unsafe` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Remembered`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Remembered.html)
 
