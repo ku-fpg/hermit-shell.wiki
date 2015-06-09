@@ -382,7 +382,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `copy-lemma` | `TransformH LCore ()` | :microphone: :speaker: |
 | `modify-lemma` | `LemmaName -> RewriteH LCore -> TransformH LCore ()` | :microphone: :speaker: |
 | `query-lemma` | `LemmaName -> TransformH LCore String -> TransformH LCore String` | :microphone: :speaker: |
-| `show-lemma` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | |
+| `show-lemma` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | :microphone: |
 | `show-lemmas` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | |
 | `show-lemmas` | `PrettyPrinter -> PrettyH LCore` | |
 | `extensionality` | `String -> RewriteH LCore` | |
