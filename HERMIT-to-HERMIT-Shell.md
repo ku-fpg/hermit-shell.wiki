@@ -485,7 +485,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `ww-result-factorisation` | `String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
 | `ww-result-factorisation-unsafe` | `String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
-| `ww-split-static-arg-unsafe` | Int -> [Int] -> String -> String -> RewriteH LCore -> RewriteH LCore | :microphone: :speaker: |
+| `ww-split-static-arg-unsafe` | `Int -> [Int] -> String -> String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `ww-result-split` | `String -> String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `ww-result-split-unsafe` | `String -> String -> RewriteH LCore` | :microphone: :speaker: |
 | `ww-result-split-static-arg` | `Int -> [Int] -> String -> String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
