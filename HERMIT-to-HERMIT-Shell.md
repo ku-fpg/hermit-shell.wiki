@@ -284,7 +284,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `let-body` | `Crumb` | :microphone: :speaker: |
 | `case-expr` | `Crumb` | :microphone: :speaker: |
 | `case-type` | `Crumb` | :microphone: :speaker: |
-| `case-alt` | `Crumb` | :microphone: :speaker: |
+| `case-alt` | `Int -> Crumb` | :microphone: :speaker: |
 | `cast-expr` | `Crumb` | :microphone: :speaker: |
 | `cast-co` | `Crumb` | :microphone: :speaker: |
 | `tick-expr` | `Crumb` | :microphone: :speaker: |
