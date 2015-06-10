@@ -296,7 +296,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `tyCon-arg` | `Crumb` | :microphone: :speaker: |
 | `fun-dom` | `Crumb` | :microphone: :speaker: |
 | `fun-cod` | `Crumb` | :microphone: :speaker: |
-| `forall-body` | `Crumb` | |
+| `forall-body` | `Crumb` | :microphone: :speaker: |
 | `refl-type` | `Crumb` | :microphone: :speaker: |
 | `coCon-arg` | `Crumb` | :microphone: :speaker: |
 | `appCo-fun` | `Crumb` | :microphone: :speaker: |
@@ -312,7 +312,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `inst-co` | `Crumb` | :microphone: :speaker: |
 | `inst-type` | `Crumb` | :microphone: :speaker: |
 | `lr-co` | `Crumb` | :microphone: :speaker: |
-| `forall-body` | `Crumb` | |
+| `forall-body` | `Crumb` | :microphone: :speaker: |
 | `conj-lhs` | `Crumb` | :microphone: :speaker: |
 | `conj-rhs` | `Crumb` | :microphone: :speaker: |
 | `disj-lhs` | `Crumb` | :microphone: :speaker: |
