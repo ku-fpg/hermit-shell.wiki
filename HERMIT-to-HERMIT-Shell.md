@@ -446,9 +446,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 | Name | Type | Done |
 |------|-----:|------|
 | `beta-reduce-plus` | `RewriteH LCore` | :microphone: :speaker: |
-| `unfold` | `RewriteH LCore` | |
-| `unfold` | `OccurrenceName -> RewriteH LCore` | |
-| `unfold` | `[OccurrenceName] -> RewriteH LCore` | |
+| `unfold` | `RewriteH LCore` | :microphone: :speaker: |
+| `unfold` | `OccurrenceName -> RewriteH LCore` | :microphone: :speaker: |
+| `unfold` | `[OccurrenceName] -> RewriteH LCore` | :microphone: :speaker: |
 | `unfold-saturated` | `RewriteH LCore` | :microphone: :speaker: |
 | `specialize` | `RewriteH LCore` | :microphone: :speaker: |
 | `unsafe-replace` | `CoreString -> RewriteH LCore` | |
