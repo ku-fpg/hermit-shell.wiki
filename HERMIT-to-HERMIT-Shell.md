@@ -24,7 +24,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | Name | Type | Done |
 |------|-----:|------|
 | `alpha` | `RewriteH LCore` | :microphone: :speaker: |
-| `alpha-lam` | `String -> RewriteH LCore` | |
+| `alpha-lam` | `String -> RewriteH LCore` | :microphone: :speaker: |
 | `alpha-lam` | `RewriteH LCore` | :microphone: :speaker: |
 | `alpha-case-binder` | `String -> RewriteH LCore` | :microphone: :speaker: |
 | `alpha-case-binder` | `RewriteH LCore` | :microphone: :speaker: |
