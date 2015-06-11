@@ -67,8 +67,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `fix-computation-rule` | `BiRewriteH LCore` | :microphone: :speaker: |
 | `fix-rolling-rule` | ` BiRewriteH LCore` | :microphone: :speaker: |
 | `fix-fusion-rule` | `String -> String -> String -> RewriteH LCore -> RewriteH LCore -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
-| `fix-fusion-rule-unsafe` | `String -> String -> String -> RewriteH LCore -> BiRewriteH LCore` | |
-| `fix-fusion-rule-unsafe` | `String -> String -> String -> BiRewriteH LCore` | |
+| `fix-fusion-rule-unsafe` | `String -> String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
+| `fix-fusion-rule-unsafe` | `String -> String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Fold`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Fold.html)
 
