@@ -82,7 +82,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `static-arg` | `RewriteH LCore` | :microphone: :speaker: |
 | `static-arg-types` | `RewriteH LCore` | :microphone: :speaker: |
-| `static-arg-pos` | `[Int] -> RewriteH LCore` | |
+| `static-arg-pos` | `[Int] -> RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.GHC`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-GHC.html)
 
