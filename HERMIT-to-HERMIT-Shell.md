@@ -94,8 +94,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `lint-expr` | `TransformH LCoreTC String` | :microphone: :speaker: |
 | `lint-module` | `TransformH LCoreTC String` | :microphone: :speaker: |
 | `lint` | `TransformH LCoreTC String` | :microphone: :speaker: |
-| `load-lemma-library` | `HermitName -> TransformH LCore String` | |
-| `load-lemma-library` | `HermitName -> LemmaName -> TransformH LCore String` | |
+| `load-lemma-library` | `HermitName -> TransformH LCore String` | :microphone: :speaker: |
+| `load-lemma-library` | `HermitName -> LemmaName -> TransformH LCore String` | :microphone: :speaker: |
 | `inject-dependency` | `String -> TransformH LCore ()` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Induction`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Induction.html)
