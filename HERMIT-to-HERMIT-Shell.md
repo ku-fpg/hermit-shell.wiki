@@ -109,9 +109,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `inline` | `RewriteH LCore` | |
-| `inline` | `OccurrenceName -> RewriteH LCore` | |
-| `inline` | `[String] -> RewriteH LCore` | |
+| `inline` | `RewriteH LCore` | :microphone: :speaker: |
+| `inline` | `OccurrenceName -> RewriteH LCore` | :microphone: :speaker: |
+| `inline` | `[String] -> RewriteH LCore` | :microphone: :speaker: |
 | `inline-case-scrutinee` | `RewriteH LCore` | :microphone: :speaker: |
 | `inline-case-alternative` | `RewriteH LCore` | :microphone: :speaker: |
 
