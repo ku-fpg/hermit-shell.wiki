@@ -564,8 +564,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `set-pp-type` | `PpType -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-coercion` | `PpType -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-uniques` | `Bool -> ShellEffect` | :microphone: :speaker: |
-| `{` | `KernelEffect` | :speaker: |
-| `}` | `KernelEffect` | :speaker: |
+| `{` | `KernelEffect` | :microphone: :speaker: |
+| `}` | `KernelEffect` | :microphone: :speaker: |
 | `load` | `String -> String -> ScriptEffect` | :microphone: :speaker: |
 | `load-and-run` | `String -> ScriptEffect` | :microphone: :speaker: |
 | `save` | `String -> ScriptEffect` | :microphone: :speaker: |
