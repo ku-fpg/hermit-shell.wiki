@@ -86,7 +86,7 @@ The `HERMIT.Dictionary.Kure` module contains a number of operators designed to c
 
 It is not immediately apparently how we want to handle these operators and where the composition should be performed (see: https://github.com/ku-fpg/hermit-shell/issues/12).
 
-For now, they are not overloaded, following the design of the rest of the API.  However, they easily could be:
+For now, they are overloaded in the new shell's API:
 ```
 (<+) :: External (TransformH a b) 
      => Transform a b -> Transform a b -> Transform a b
@@ -96,4 +96,4 @@ For now, they are not overloaded, following the design of the rest of the API.  
 (>>>) x y = Transform $ method ">>>" [toJSON x, toJSON y]
 ```
 
-There are only two original `External` instances for `(<+)`, though, despite it being a much more polymorphic primitive combinator of KURE.  Maybe this is an indication that we are constraining its use by the shell too much?
+There are only two original `External` instances for `(<+)`, though, despite it being a much more polymorphic primitive combinator of KURE.  Maybe this is an indication that we are constraining its use by the server too much?
