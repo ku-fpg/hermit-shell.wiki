@@ -80,3 +80,10 @@ In the new shell we have done a blanket replacement of these types with a single
 We need to figure out if we want to distinguish between these types, or if a single type will do.  If we decide on the latter, then I'd suggest using `String` to eliminate the need for the `OverloadedString` extension.
 
 We also probably want to review the API to see where there are inconsistencies.  For example `inlineWith` takes a `Name` but `inlineAny` takes a list of `String`s.  This is due to their correspondence with `inlineMatchingPredR` and `inlineNamesR`, respectively.
+
+# Composing Rewrites
+The `HERMIT.Dictionary.Kure` module contains a number of operators designed to compose transformations/rewrites/etc.  
+
+It is not immediately apparently how we want to handle these operators and where the composition should be performed (see: https://github.com/ku-fpg/hermit-shell/issues/12).
+
+For now, they are translated and transmitted naively as if they were any other method. 
