@@ -69,3 +69,12 @@ The `HERMIT.Server.Parser.Transform` module is unwieldy to say the least.  A lot
 Does `External` need to be a type family though?  It's included type, `R`, only has two cases, functional and non-functional, and is only used to compute the return type for `matchExternal` which again has only two cases, the default and a special case for functional external values.  
 
 `R` is identical to the `ReturnType` type family from the example in the Overloading section.  Could we split it off as a "utility" type family and reduce `External` to just a type class?
+
+# `HermitName` vs. `Name` vs. `String`
+
+The old HERMIT shell had a variety of `newtype` wrappers to `HermitName` to differentiate between its various uses, mainly for tab completion purposes.
+Similarly, it has a variety of `newtype` wrappers to `String`, e.g. `LemmaName`, for similar reasons.
+
+In the new shell we have done a blanket replacement of these types with a single type:  `Name`; again, a `newtype` wrapper to `String`.
+
+We need to figure out if we want to distinguish between these types, or if a single type will do.  If we decide on the latter, then I'd suggest using `String` to eliminate the need for the `OverloadedString` extension.
