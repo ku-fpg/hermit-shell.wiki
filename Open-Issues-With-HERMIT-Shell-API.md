@@ -78,3 +78,5 @@ Similarly, it has a variety of `newtype` wrappers to `String`, e.g. `LemmaName`,
 In the new shell we have done a blanket replacement of these types with a single type:  `Name`; again, a `newtype` wrapper to `String`.
 
 We need to figure out if we want to distinguish between these types, or if a single type will do.  If we decide on the latter, then I'd suggest using `String` to eliminate the need for the `OverloadedString` extension.
+
+We also probably want to review the API to see where there are inconsistencies.  For example `inlineWith` takes a `Name` but `inlineAny` takes a list of `String`s.  This is due to their correspondence with `inlineMatchingPredR` and `inlineNamesR`, respectively.
