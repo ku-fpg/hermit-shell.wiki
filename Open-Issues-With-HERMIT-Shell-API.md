@@ -86,4 +86,4 @@ The `HERMIT.Dictionary.Kure` module contains a number of operators designed to c
 
 It is not immediately apparently how we want to handle these operators and where the composition should be performed (see: https://github.com/ku-fpg/hermit-shell/issues/12).
 
-For now, they are translated and transmitted naively as if they were any other method. 
+For now, they are constrained by `External` and the server handles the overloading and composition (see: HERMIT.API.Dictionary.KURE for details.).
