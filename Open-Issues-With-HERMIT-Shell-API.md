@@ -52,3 +52,20 @@ Currently we perform no overloading and instead implement interface methods usin
 * `XWith :: a -> Rewrite LCore` - a base rewrite, `X`, that takes an argument, i.e. do `X` with `a`.  Equivalent to calling API methods with optional arguments using a value of type `Just a`.
 
 * `XAny :: [a] -> Rewrite LCore` - a base rewrite, `X`, that takes a list of arguments, i.e. do `X` with the first `a` that works.  Usually maps directly to an equivalent API method but in most cases is functionally equivalent to `tryFind XWith` where `tryFind :: MonadPlus m => (a -> m b) -> [a] -> m b`.
+
+
+# Externals
+
+Currently, the definition of externals in the new shell is largely inherited from the old shell.  Can this be optimized at all?
+
+## Problems:
+
+1.  Do we need to continue carrying the documentation for external values?
+GHC is notoriously bad at compiling modules with large numbers of 'String' constants.  If we have no intention of using this documentation, i.e. recreating the help functions from the old shell, then we should really get rid of it; both to help compilation and improve the readability/clarity of `External` instances.
+
+2.  Does `External` need to be a type family?
+The `HERMIT.Server.Parser.Transform` module is unwieldy to say the least.  A lot of this is due to the multiple `External` instances being mutually-recursive.  HS-Boot files do not support type families at this time, so there is no way to separate these instances into their own modules.
+
+Does `External` need to be a type family though?  It's included type, `R`, only has two cases, functional and non-functional, and is only used to compute the return type for `matchExternal` which again has only two cases, the default and a special case for functional external values.  
+
+`R` is identical to the `ReturnType` type family from the example in the Overloading section.  Could we split it off as a "utility" type family and reduce `External` to just a type class?
