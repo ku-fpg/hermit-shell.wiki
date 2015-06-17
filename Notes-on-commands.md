@@ -9,3 +9,5 @@
 * In HERMIT, `set-pp-width` doesn't seem to do anything.
 
 * In HERMIT, `rule-to-lemma` seems to only take one argument (the name of the rule) but the code indicates that it takes two (the first one being a `PrettyPrinter`). This first argument must be passed automatically at some point and we should figure out how to implement this in `hermit-shell`.
+
+* What should be done about duplicates of commonly used Prelude functions like `repeat`?
