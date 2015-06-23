@@ -141,4 +141,4 @@ HERMIT> lhs (undefined :: Transform LCore LCoreTC)
   * __Pros__:
       Full type safety with no confusing error messages. Using a common prefix allows GHCIs tab completion to help remember the names (not a pro over the other options, but an important point).
   * __Cons__:
-      Need to come up with new names and differs from the original HERMIT interface.
+      Need to come up with new names and differs slightly from the original HERMIT interface.
