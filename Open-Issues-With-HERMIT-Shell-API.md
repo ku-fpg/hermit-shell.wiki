@@ -107,7 +107,7 @@ Some commands, such as `lhs` and `rhs`, have `Transform` overloaded in at least 
     lhs :: RewriteH LCore -> RewriteH LCore
 
 There are three options here:
- 1. Make the command fully parametrically polymorphic: `lhs :: Transform LCore b -> Trasnform LCore b`
+ 1. Make the command fully parametrically polymorphic: `lhs :: Transform LCore b -> Transform LCore b`
   * __Pros__:
     Simplicity of use and simple implementation
   * __Cons__:
