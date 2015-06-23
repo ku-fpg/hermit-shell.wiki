@@ -385,8 +385,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `show-lemma` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | :microphone: |
 | `show-lemmas` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | |
 | `show-lemmas` | `PrettyPrinter -> PrettyH LCore` | |
-| `extensionality` | `String -> RewriteH LCore` | |
-| `extensionality` | `RewriteH LCore` | |
+| `extensionality` | `String -> RewriteH LCore` | :microphone: :speaker: |
+| `extensionality` | `RewriteH LCore` | :microphone: :speaker: |
 | `lhs` | `TransformH LCore String -> TransformH LCore String` | :microphone: :speaker: |
 | `lhs` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `rhs` | `TransformH LCore String -> TransformH LCore String` | :microphone: :speaker: |
