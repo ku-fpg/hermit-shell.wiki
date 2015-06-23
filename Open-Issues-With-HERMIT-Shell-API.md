@@ -101,7 +101,7 @@ For now, they are overloaded in the new shell's API:
 There are only two original `External` instances for `(<+)`, though, despite it being a much more polymorphic primitive combinator of KURE.  Maybe this is an indication that we are constraining its use by the server too much?
 
 # Overloaded `Transform`s
-Some commands, such as `lhs` and `rhs`, have `Transform` overloaded in at least one argument but are not fully parametrically polymorphic in that argument. For example, the two types of lhs are:
+Some commands, such as `lhs`, `rhs` and `both`, have `Transform` overloaded in at least one argument but are not fully parametrically polymorphic in that argument. For example, the two types of lhs are:
 
     lhs :: TransformH LCore String -> TransformH LCore String
     lhs :: RewriteH LCore -> RewriteH LCore
@@ -144,3 +144,10 @@ HERMIT> lhs (undefined :: Transform LCore LCoreTC)
       Full type safety with no confusing error messages. Using a common prefix allows GHCIs tab completion to help remember the names (not a pro over the other options, but an important point).
   * __Cons__:
       Need to come up with new names and differs slightly from the original HERMIT interface.
+
+Currently, we use option 3 with the two functions for `lhs` following the naming convention:
+
+    lhsT :: Transform LCore String -> Transform LCore String
+    lhsR :: Rewrite LCore -> Rewrite LCore
+
+and so on for the others.
