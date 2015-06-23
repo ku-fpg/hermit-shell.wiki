@@ -9,7 +9,9 @@ API method:
 
 Shell interface:  
 `alphaLam :: Rewrite LCore`
+
 `alphaLam :: String -> Rewrite LCore`
+
 
 ## Question:  To Overload or Not to Overload?
 See:  https://github.com/ku-fpg/hermit-shell/wiki/Variadic-Functions-in-Shell-DSL
