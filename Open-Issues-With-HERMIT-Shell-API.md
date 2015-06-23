@@ -137,6 +137,8 @@ HERMIT> lhs (undefined :: Transform LCore LCoreTC)
         it = lhs (undefined :: Transform LCore LCoreTC)
     ```
 
+     The more important content of the error message is on the "Actual type" line, while the first line only tells you that something strange is going on with promoted booleans.
+
  3. Use separate monomorphic functions for each type.
   * __Pros__:
       Full type safety with no confusing error messages. Using a common prefix allows GHCIs tab completion to help remember the names (not a pro over the other options, but an important point).
