@@ -403,9 +403,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `remember` | `LemmaName -> TransformH LCore ()` | |
-| `unfold-remembered` | `LemmaName -> RewriteH LCore` | |
-| `fold-remembered` | `LemmaName -> RewriteH LCore` | |
+| `remember` | `LemmaName -> TransformH LCore ()` | :microphone: :speaker: |
+| `unfold-remembered` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `fold-remembered` | `LemmaName -> RewriteH LCore` | :microphone: :speaker:|
 | `fold-any-remembered` | `RewriteH LCore` | |
 | `show-remembered` | `PrettyPrinter -> PrettyH LCore` | |
 
