@@ -137,7 +137,7 @@ HERMIT> lhs (undefined :: Transform LCore LCoreTC)
         it = lhs (undefined :: Transform LCore LCoreTC)
     ```
 
-     The more important content of the error message is on the "Actual type" line, while the first line only tells you that something strange is going on with promoted booleans.
+     The most important content of the error message is on the "Actual type" line, while the first line only tells you that something strange is going on with promoted booleans.
 
  3. Use separate monomorphic functions for each type.
   * __Pros__:
