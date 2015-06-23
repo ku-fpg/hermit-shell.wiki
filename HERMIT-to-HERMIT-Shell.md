@@ -584,8 +584,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `prove-lemma` | | |
-| `end-proof` | | |
-| `end-case` | | |
-| `assume` | | |
+| `prove-lemma` | `LemmaName -> ShellEffect` | :microphone: :speaker: |
+| `end-proof` | `ProofShellCommand` | :microphone: :speaker: |
+| `end-case` | `ProofShellCommand` | :microphone: :speaker: |
+| `assume` | `ProofShellCommand` | :microphone: :speaker: |
  
