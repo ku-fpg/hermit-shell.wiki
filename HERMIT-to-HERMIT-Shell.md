@@ -387,12 +387,12 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `show-lemmas` | `PrettyPrinter -> PrettyH LCore` | |
 | `extensionality` | `String -> RewriteH LCore` | |
 | `extensionality` | `RewriteH LCore` | |
-| `lhs` | `TransformH LCore String -> TransformH LCore String` | |
-| `lhs` | `RewriteH LCore -> RewriteH LCore` | |
-| `rhs` | `TransformH LCore String -> TransformH LCore String` | |
-| `rhs` | `RewriteH LCore -> RewriteH LCore` | |
-| `both` | `RewriteH LCore -> RewriteH LCore` | |
-| `both` | `TransformH LCore String -> TransformH LCore String` | |
+| `lhs` | `TransformH LCore String -> TransformH LCore String` | :microphone: :speaker: |
+| `lhs` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `rhs` | `TransformH LCore String -> TransformH LCore String` | :microphone: :speaker: |
+| `rhs` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `both` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `both` | `TransformH LCore String -> TransformH LCore String` | :microphone: :speaker: |
 | `reflexivity` | `RewriteH LCore` | :microphone: :speaker: |
 | `simplify-lemma` | `RewriteH LCore` | :microphone: :speaker: |
 | `split-antecedent` | `RewriteH LCore` | :microphone: :speaker: |
