@@ -99,3 +99,46 @@ For now, they are overloaded in the new shell's API:
 ```
 
 There are only two original `External` instances for `(<+)`, though, despite it being a much more polymorphic primitive combinator of KURE.  Maybe this is an indication that we are constraining its use by the server too much?
+
+# Overloaded `Transform`s
+Some commands, such as `lhs` and `rhs`, have `Transform` overloaded in at least one argument but are not fully parametrically polymorphic in that argument. For example, the two types of lhs are:
+
+    lhs :: TransformH LCore String -> TransformH LCore String
+    lhs :: RewriteH LCore -> RewriteH LCore
+
+There are three options here:
+ 1. Make the command fully parametrically polymorphic: `lhs :: Transform LCore b -> Trasnform LCore b`
+  * __Pros__:
+    Simplicity of use and simple implementation
+  * __Cons__:
+    Could potentially prevent important type errors from occurring (I'm not sure whether or not this would be the case though)
+
+ 2. Restrict the type argument:
+
+  ```
+lhs :: (b == String || b == LCore) ~ 'True
+    => Transform LCore b -> Transform LCore b
+  ```
+
+  * __Pros__:
+      All potential type errors are definitely caught while remaining as polymorphic as possible (that is, it is *exactly* as polymorphic as it "should be"). Also, note that type error messages remain normal looking if `lhs` is given something that isn't a `Transform` at all (for instance, if it is given a `Crumb` as its argument instead of some sort of `Transform`).
+  * __Cons__:
+      Error messages are less intuitive if it is given the wrong kind of `Transform`. Here's a sample message:
+
+    ```
+HERMIT> lhs (undefined :: Transform LCore LCoreTC)
+
+<interactive>:4:1:
+    Couldn't match type ‘'False’ with ‘'True’
+    Expected type: 'True
+      Actual type: (LCoreTC == String) || (LCoreTC == LCore)
+    In the expression: lhs (undefined :: Transform LCore LCoreTC)
+    In an equation for ‘it’:
+        it = lhs (undefined :: Transform LCore LCoreTC)
+    ```
+
+ 3. Use separate monomorphic functions for each type.
+  * __Pros__:
+      Full type safety with no confusing error messages. Using a common prefix allows GHCIs tab completion to help remember the names (not a pro over the other options, but an important point).
+  * __Cons__:
+      Need to come up with new names and differs from the original HERMIT interface.
