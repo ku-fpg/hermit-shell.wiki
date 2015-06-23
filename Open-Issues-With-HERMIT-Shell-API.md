@@ -116,8 +116,8 @@ There are three options here:
  2. Restrict the type argument:
 
   ```
-lhs :: (b == String || b == LCore) ~ 'True
-    => Transform LCore b -> Transform LCore b
+  lhs :: (b == String || b == LCore) ~ 'True
+      => Transform LCore b -> Transform LCore b
   ```
 
   * __Pros__:
