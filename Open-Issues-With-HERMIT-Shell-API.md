@@ -113,7 +113,7 @@ There are three options here:
   * __Cons__:
     Could potentially prevent important type errors from occurring (I'm not sure whether or not this would be the case though)
 
- 2. Restrict the type argument:
+ 2. Restrict the type argument using the promoted type-level equality and type-level boolean operations provided by `base`:
 
   ```
   lhs :: (b == String || b == LCore) ~ 'True
