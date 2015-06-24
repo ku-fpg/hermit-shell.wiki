@@ -456,7 +456,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `unsafe-replace` | `CoreString -> RewriteH LCore` | |
+| `unsafe-replace` | `CoreString -> RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.WorkerWrapper.Common`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-Common.html)
 
