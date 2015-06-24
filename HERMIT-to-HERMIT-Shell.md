@@ -467,7 +467,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `ww-factorisation-unsafe` | | :microphone: :speaker: |
+| `ww-factorisation-unsafe` | `String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
 | `ww-split-unsafe` | | :microphone: :speaker: |
 | `ww-assumption-B` | | :microphone: :speaker: |
 | `ww-assumption-A-unsafe` | | :microphone: :speaker: |
