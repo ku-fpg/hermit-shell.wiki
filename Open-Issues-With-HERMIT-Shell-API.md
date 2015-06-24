@@ -109,7 +109,10 @@ lhs :: RewriteH LCore -> RewriteH LCore
 ```
 
 Here are three possible options:
- 1. Make the command fully parametrically polymorphic: `lhs :: Transform LCore b -> Transform LCore b`
+ 1. Make the command fully parametrically polymorphic:
+
+        lhs :: Transform LCore b -> Transform LCore b
+
   * __Pros__:
     Simplicity of use and simple implementation
   * __Cons__:
