@@ -451,6 +451,11 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `unfold` | `[OccurrenceName] -> RewriteH LCore` | :microphone: :speaker: |
 | `unfold-saturated` | `RewriteH LCore` | :microphone: :speaker: |
 | `specialize` | `RewriteH LCore` | :microphone: :speaker: |
+
+### [`HERMIT.Dictionary.Unsafe`](https://hackage.haskell.org/package/hermit-1.0.0.0/docs/HERMIT-Dictionary-Unsafe.html)
+
+| Name | Type | Done |
+|------|-----:|------|
 | `unsafe-replace` | `CoreString -> RewriteH LCore` | |
 
 ### [`HERMIT.Dictionary.WorkerWrapper.Common`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-WorkerWrapper-Common.html)
