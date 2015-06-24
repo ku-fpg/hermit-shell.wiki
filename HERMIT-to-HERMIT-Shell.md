@@ -537,7 +537,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `continue` | `ShellEffect` | :microphone: :speaker: |
 | `gc` | | |
 | `gc` | | |
-| `display` | | |
+| `display` | | :microphone: :speaker: |
 | `up` | `KernelEffect` | :microphone: :speaker: |
 | `navigate` | | |
 | `command-line` | | |
