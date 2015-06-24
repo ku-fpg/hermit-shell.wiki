@@ -118,7 +118,7 @@ Here are three possible options:
   * __Cons__:
     Could potentially prevent important type errors from occurring (I'm not sure whether or not this would be the case though)
 
- 2. Restrict the type argument using the promoted type-level equality and type-level boolean operations provided by `base`:
+ 2. Restrict the type argument using the promoted type-level equality and type-level boolean operations provided by `base` (specifically, from `Data.Type.Equality` and `Data.Type.Bool`):
 
   ```
    lhs :: (b == String || b == LCore) ~ 'True
