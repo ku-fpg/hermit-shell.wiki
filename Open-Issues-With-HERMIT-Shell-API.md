@@ -152,7 +152,7 @@ Currently, we use option 3 with the following naming convention:
 
 and so on for the others.
 
-Another command that has a similar issue is `parentOf`, which has the types:
+Another command that has a similar issue is `parentOf` (from `HERMIT.Dictionary.Local.Case`), which has the types:
 
     parentOf :: TransformH LCore LocalPathH -> TransformH LCore LocalPathH
     parentOf :: TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH
