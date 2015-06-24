@@ -405,8 +405,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `remember` | `LemmaName -> TransformH LCore ()` | :microphone: :speaker: |
 | `unfold-remembered` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
-| `fold-remembered` | `LemmaName -> RewriteH LCore` | :microphone: :speaker:|
-| `fold-any-remembered` | `RewriteH LCore` | |
+| `fold-remembered` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `fold-any-remembered` | `RewriteH LCore` | :microphone: :speaker: |
 | `show-remembered` | `PrettyPrinter -> PrettyH LCore` | |
 
 ### [`HERMIT.Dictionary.Rules`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Rules.html)
