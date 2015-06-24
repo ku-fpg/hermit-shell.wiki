@@ -103,8 +103,10 @@ There are only two original `External` instances for `(<+)`, though, despite it 
 # Overloaded `Transform`s
 Some commands, such as `lhs`, `rhs` and `both`, have `Transform` overloaded in at least one argument but are not fully parametrically polymorphic in that argument. For example, the two types of lhs are:
 
-    lhs :: TransformH LCore String -> TransformH LCore String
-    lhs :: RewriteH LCore -> RewriteH LCore
+```
+lhs :: TransformH LCore String -> TransformH LCore String
+lhs :: RewriteH LCore -> RewriteH LCore
+```
 
 Here are three possible options:
  1. Make the command fully parametrically polymorphic: `lhs :: Transform LCore b -> Transform LCore b`
