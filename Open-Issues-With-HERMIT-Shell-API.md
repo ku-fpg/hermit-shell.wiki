@@ -153,7 +153,7 @@ HERMIT> lhs (undefined :: Transform LCore LCoreTC)
 Currently, we use option 3 with the following naming convention:
 
     lhsT :: Transform LCore String -> Transform LCore String
-    lhsR :: Rewrite LCore -> Rewrite LCore
+    lhsR :: Rewrite LCore          -> Rewrite LCore
 
 and so on for the others.
 
