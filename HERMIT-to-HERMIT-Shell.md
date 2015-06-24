@@ -331,7 +331,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `binding-of` | `BindingName -> TransformH LCoreTC LocalPathH` | :white_check_mark: |
 | `occurrence-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
 | `application-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
-| `consider` | `Considerable -> TransformH LCore LocalPathH` | |
+| `consider` | `Considerable -> TransformH LCore LocalPathH` | :microphone: :speaker: |
 | `arg` | `Int -> TransformH LCore LocalPathH` | :microphone: :speaker: |
 | `lams-body` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
 | `lets-body` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
