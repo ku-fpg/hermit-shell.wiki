@@ -559,7 +559,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `dump` | | |
 | `dump` | | |
 | ~~`dump-lemma`~~ | ~~`LemmaName -> FilePath -> PrettyPrinter -> String -> Int -> TransformH LCoreTC ()`~~ | (subsumed by the `dump-lemma` below) |
-| `dump-lemma` | `PrettyPrinter -> LemmaName -> FilePath -> String -> Int -> TransformH LCoreTC ()` | |
+| `dump-lemma` | `PrettyPrinter -> LemmaName -> FilePath -> String -> Int -> TransformH LCoreTC ()` | :microphone: :speaker: |
 | `set-pp-width` | `Int -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-type` | `PpType -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-coercion` | `PpType -> ShellEffect` | :microphone: :speaker: |
