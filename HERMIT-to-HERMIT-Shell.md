@@ -557,7 +557,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `set-pp-renderer` | | |
 | `set-pp-renderer` | | |
 | `dump` | `String -> PrettyPrinter -> String -> Int -> ShellEffect` | :microphone: :speaker: |
-| `dump` | `String -> String -> Int -> ShellEffect` | (was deprecated) |
+| ~~`dump`~~ | ~~`String -> String -> Int -> ShellEffect`~~ | (was deprecated) |
 | ~~`dump-lemma`~~ | ~~`LemmaName -> FilePath -> PrettyPrinter -> String -> Int -> TransformH LCoreTC ()`~~ | (subsumed by the `dump-lemma` below) |
 | `dump-lemma` | `PrettyPrinter -> LemmaName -> FilePath -> String -> Int -> TransformH LCoreTC ()` | :microphone: :speaker: |
 | `set-pp-width` | `Int -> ShellEffect` | :microphone: :speaker: |
