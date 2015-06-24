@@ -106,7 +106,7 @@ Some commands, such as `lhs`, `rhs` and `both`, have `Transform` overloaded in a
     lhs :: TransformH LCore String -> TransformH LCore String
     lhs :: RewriteH LCore -> RewriteH LCore
 
-There are three options here:
+Here are three possible options:
  1. Make the command fully parametrically polymorphic: `lhs :: Transform LCore b -> Transform LCore b`
   * __Pros__:
     Simplicity of use and simple implementation
@@ -151,3 +151,10 @@ Currently, we use option 3 with the following naming convention:
     lhsR :: Rewrite LCore -> Rewrite LCore
 
 and so on for the others.
+
+Another command that has a similar issue is `parentOf`, which has the types:
+
+    parentOf :: TransformH LCore LocalPathH -> TransformH LCore LocalPathH
+    parentOf :: TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH
+
+This command is unimplemented at the moment, but the above discussion also applies.
