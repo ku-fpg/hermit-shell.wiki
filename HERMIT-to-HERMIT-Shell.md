@@ -351,9 +351,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `info` | `TransformH LCoreTC String` | |
-| `compare-bound-ids` | `HermitName -> HermitName -> TransformH LCoreTC ()` | |
-| `compare-core-at` | ` TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH -> TransformH LCoreTC ()` | |
+| `info` | `TransformH LCoreTC String` | :microphone: :speaker:  |
+| `compare-bound-ids` | `HermitName -> HermitName -> TransformH LCoreTC ()` | :microphone: :speaker:  |
+| `compare-core-at` | ` TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH -> TransformH LCoreTC ()` | :microphone: :speaker:  |
 
 ### [`HERMIT.Dictionary.Reasoning`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Reasoning.html)
 
