@@ -105,7 +105,7 @@ Some commands, such as `lhs`, `rhs` and `both`, have `Transform` overloaded in a
 
 ```
 lhs :: TransformH LCore String -> TransformH LCore String
-lhs :: RewriteH LCore -> RewriteH LCore
+lhs :: RewriteH LCore          -> RewriteH LCore
 ```
 
 Here are three possible options:
