@@ -118,8 +118,8 @@ Here are three possible options:
  2. Restrict the type argument using the promoted type-level equality and type-level boolean operations provided by `base`:
 
   ```
-  lhs :: (b == String || b == LCore) ~ 'True
-      => Transform LCore b -> Transform LCore b
+   lhs :: (b == String || b == LCore) ~ 'True
+        => Transform LCore b -> Transform LCore b
   ```
 
   * __Pros__:
