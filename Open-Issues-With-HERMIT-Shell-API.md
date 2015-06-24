@@ -159,7 +159,7 @@ and so on for the others.
 
 Another command that has a similar issue is `parentOf` (from `HERMIT.Dictionary.Local.Case`), which has the types:
 
-    parentOf :: TransformH LCore LocalPathH -> TransformH LCore LocalPathH
+    parentOf :: TransformH LCore LocalPathH   -> TransformH LCore LocalPathH
     parentOf :: TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH
 
 This command is unimplemented at the moment, but the above discussion also applies.
