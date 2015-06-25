@@ -336,8 +336,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `lams-body` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
 | `lets-body` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
 | `prog-end` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
-| `parent-of` | `TransformH LCore LocalPathH -> TransformH LCore LocalPathH` | |
-| `parent-of` | `TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH` | |
+| `parent-of` | `TransformH LCore LocalPathH -> TransformH LCore LocalPathH` | :microphone: :speaker: |
+| `parent-of` | `TransformH LCoreTC LocalPathH -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.New`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-New.html)
 
