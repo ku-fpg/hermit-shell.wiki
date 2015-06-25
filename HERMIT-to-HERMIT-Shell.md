@@ -181,7 +181,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `case-float-app` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-float-arg` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
-| `case-float-arg` | `CoreString -> RewriteH LCore -> RewriteH LCore` | |
+| `case-float-arg` | `CoreString -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `case-float-arg-unsafe` | `CoreString -> RewriteH LCore` | :microphone: :speaker: |
 | `case-float-arg-unsafe` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
 | `case-float-arg-lemma` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
