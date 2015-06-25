@@ -414,14 +414,14 @@ HERMIT Type | HERMIT-shell Type | Notes
 | Name | Type | Done |
 |------|-----:|------|
 | `show-rules` | `TransformH LCoreTC String` | :microphone: :speaker: |
-| `show-rule` | `PrettyPrinter -> RuleName -> TransformH LCoreTC DocH` | :microphone: :speaker: |
+| `show-rule` | `PrettyPrinter -> RuleName -> TransformH LCoreTC DocH` | |
 | `fold-rule` | `RuleName -> RewriteH LCore` | :microphone: :speaker: |
 | `fold-rules` | `[RuleName] -> RewriteH LCore` | :microphone: :speaker: |
 | `unfold-rule` | `RuleName -> RewriteH LCore` | :microphone: :speaker: |
 | `unfold-rule-unsafe` | `RuleName -> RewriteH LCore` | :microphone: :speaker: |
 | `unfold-rules` | `[RuleName] -> RewriteH LCore` | :microphone: :speaker: |
 | `unfold-rules-unsafe` | `[RuleName] -> RewriteH LCore` | :microphone: :speaker: |
-| `rule-to-lemma` | `PrettyPrinter -> RuleName -> TransformH LCore DocH` | :microphone: :speaker: |
+| `rule-to-lemma` | `PrettyPrinter -> RuleName -> TransformH LCore DocH` | |
 | `spec-constr` | `RewriteH LCore` | :microphone: :speaker: |
 | `specialise` | `RewriteH LCore` | :microphone: :speaker: |
 
@@ -561,7 +561,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `set-pp` | `String -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-renderer` | | |
 | `set-pp-renderer` | | |
-| `dump` | `String -> PrettyPrinter -> String -> Int -> ShellEffect` | :microphone: :speaker: |
+| `dump` | `String -> PrettyPrinter -> String -> Int -> ShellEffect` | |
 | ~~`dump`~~ | ~~`String -> String -> Int -> ShellEffect`~~ | (was deprecated) |
 | ~~`dump-lemma`~~ | ~~`LemmaName -> FilePath -> PrettyPrinter -> String -> Int -> TransformH LCoreTC ()`~~ | (subsumed by the `dump-lemma` below) |
 | `dump-lemma` | `PrettyPrinter -> LemmaName -> FilePath -> String -> Int -> TransformH LCoreTC ()` |  |
