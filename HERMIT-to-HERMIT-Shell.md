@@ -180,10 +180,10 @@ HERMIT Type | HERMIT-shell Type | Notes
 | Name | Type | Done |
 |------|-----:|------|
 | `case-float-app` | `RewriteH LCore` | :microphone: :speaker: |
-| `case-float-arg` | `RewriteH LCore -> RewriteH LCore` | |
+| `case-float-arg` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `case-float-arg` | `CoreString -> RewriteH LCore -> RewriteH LCore` | |
-| `case-float-arg-unsafe` | `CoreString -> RewriteH LCore` | |
-| `case-float-arg-unsafe` | `LemmaName -> RewriteH LCore` | |
+| `case-float-arg-unsafe` | `CoreString -> RewriteH LCore` | :microphone: :speaker: |
+| `case-float-arg-unsafe` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
 | `case-float-arg-lemma` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
 | `case-float-case` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-float-cast` | `RewriteH LCore` | :microphone: :speaker: |
@@ -195,10 +195,10 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `case-reduce-datacon` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-reduce-literal` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-reduce-unfold` | `RewriteH LCore` | :microphone: :speaker: |
-| `case-split` | `OccurrenceName -> RewriteH LCore` | |
-| `case-split` | `CoreString -> RewriteH LCore` | |
-| `case-split-inline` | `OccurrenceName -> RewriteH LCore` | |
-| `case-split-inline` | `CoreString -> RewriteH LCore` | |
+| `case-split` | `OccurrenceName -> RewriteH LCore` | :microphone: :speaker: |
+| `case-split` | `CoreString -> RewriteH LCore` | :microphone: :speaker: |
+| `case-split-inline` | `OccurrenceName -> RewriteH LCore` | :microphone: :speaker: |
+| `case-split-inline` | `CoreString -> RewriteH LCore` | :microphone: :speaker: |
 | `case-intro-seq` | `String -> RewriteH LCore` | :microphone: :speaker: |
 | `case-elim-seq` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-inline-alternative` | `RewriteH LCore` | :microphone: :speaker: |
@@ -382,7 +382,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `copy-lemma` | `TransformH LCore ()` | :microphone: :speaker: |
 | `modify-lemma` | `LemmaName -> RewriteH LCore -> TransformH LCore ()` | :microphone: :speaker: |
 | `query-lemma` | `LemmaName -> TransformH LCore String -> TransformH LCore String` | :microphone: :speaker: |
-| `show-lemma` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | :microphone: |
+| `show-lemma` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | |
 | `show-lemmas` | `PrettyPrinter -> LemmaName -> PrettyH LCore` | |
 | `show-lemmas` | `PrettyPrinter -> PrettyH LCore` | |
 | `extensionality` | `String -> RewriteH LCore` | :microphone: :speaker: |
@@ -564,7 +564,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `dump` | `String -> PrettyPrinter -> String -> Int -> ShellEffect` | :microphone: :speaker: |
 | ~~`dump`~~ | ~~`String -> String -> Int -> ShellEffect`~~ | (was deprecated) |
 | ~~`dump-lemma`~~ | ~~`LemmaName -> FilePath -> PrettyPrinter -> String -> Int -> TransformH LCoreTC ()`~~ | (subsumed by the `dump-lemma` below) |
-| `dump-lemma` | `PrettyPrinter -> LemmaName -> FilePath -> String -> Int -> TransformH LCoreTC ()` | :microphone: :speaker: |
+| `dump-lemma` | `PrettyPrinter -> LemmaName -> FilePath -> String -> Int -> TransformH LCoreTC ()` |  |
 | `set-pp-width` | `Int -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-type` | `PpType -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-coercion` | `PpType -> ShellEffect` | :microphone: :speaker: |
