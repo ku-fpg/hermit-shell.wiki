@@ -3,7 +3,7 @@
 | | Meaning |
 |-----|----|
 | :microphone:       | implemented in server |
-| :speaker:          | implemented in client | 
+| :speaker:          | implemented in client |
 | :left_right_arrow: | tested by hand, front to back, implies :microphone: & :speaker: |
 | :white_check_mark: | In a unit test. The test may or may not run |
 
@@ -24,7 +24,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | Name | Type | Done |
 |------|-----:|------|
 | `alpha` | `RewriteH LCore` | :microphone: :speaker: |
-| `alpha-lam` | `String -> RewriteH LCore` | :microphone: :speaker: |
+| `alpha-lam` | `String -> RewriteH LCore` | :white_check_mark: |
 | `alpha-lam` | `RewriteH LCore` | :microphone: :speaker: |
 | `alpha-case-binder` | `String -> RewriteH LCore` | :microphone: :speaker: |
 | `alpha-case-binder` | `RewriteH LCore` | :microphone: :speaker: |
@@ -44,9 +44,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `unfold-basic-combinator` | `RewriteH LCore` | :microphone: :speaker: |
 | `simplify` | `RewriteH LCore` | :microphone: :speaker: |
-| `bash` | `RewriteH LCore` | :microphone: :speaker: |
+| `bash` | `RewriteH LCore` | :white_check_mark: |
 | `smash` | `RewriteH LCore` | :microphone: :speaker: |
-| `bash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | :microphone: :speaker: |
+| `bash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | :white_check_mark: |
 | `smash-extended-with` | `[RewriteH LCore] -> RewriteH LCore` | :microphone: :speaker: |
 | `bash-debug` | `RewriteH LCore` | :microphone: :speaker: |
 
@@ -66,7 +66,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `fix-intro` | `RewriteH LCore` | :microphone: :speaker: |
 | `fix-computation-rule` | `BiRewriteH LCore` | :microphone: :speaker: |
 | `fix-rolling-rule` | ` BiRewriteH LCore` | :microphone: :speaker: |
-| `fix-fusion-rule` | `String -> String -> String -> RewriteH LCore -> RewriteH LCore -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
+| `fix-fusion-rule` | `String -> String -> String -> RewriteH LCore -> RewriteH LCore -> RewriteH LCore -> BiRewriteH LCore` | :white_check_mark: |
 | `fix-fusion-rule-unsafe` | `String -> String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
 | `fix-fusion-rule-unsafe` | `String -> String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
 
@@ -74,7 +74,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `fold` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
+| `fold` | `HermitName -> RewriteH LCore` | :white_check_mark: |
 
 ### [`HERMIT.Dictionary.Function`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Function.html)
 
@@ -129,7 +129,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `>>>` | `BiRewriteH LCore -> BiRewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
 | `>>>` | `RewriteH LCoreTC -> RewriteH LCoreTC -> RewriteH LCoreTC` | :microphone: :speaker: |
 | `>+>` | `RewriteH LCore -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
-| `try` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `try` | `RewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `repeat` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `replicate` | `Int -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `all` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
@@ -138,13 +138,13 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `all-bu` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `all-td` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `all-du` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
-| `any-bu` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `any-bu` | `RewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `any-td` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `any-du` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
-| `one-td` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `one-td` | `RewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `one-bu` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `prune-td` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
-| `innermost` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `innermost` | `RewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `focus` | `TransformH LCoreTC LocalPathH -> RewriteH LCoreTC -> RewriteH LCoreTC` | :microphone: :speaker: |
 | `focus` | `TransformH LCoreTC LocalPathH -> TransformH LCoreTC String -> TransformH LCoreTC String` | :microphone: :speaker: |
 | `focus` | `LocalPathH -> RewriteH LCoreTC -> RewriteH LCoreTC` | :microphone: :speaker: |
@@ -156,10 +156,10 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `when` | `TransformH LCore () -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `not` | `TransformH LCore () -> TransformH LCore ()` | :microphone: :speaker: |
 | `invert` | `BiRewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
-| `forward` | `BiRewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `forward` | `BiRewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `backward` | `BiRewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `test` | `RewriteH LCore -> TransformH LCore String` | :microphone: :speaker: |
-| `any-call` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `any-call` | `RewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `promote` | `RewriteH LCore -> RewriteH LCoreTC` | :microphone: :speaker: |
 | `extract` | `RewriteH LCoreTC -> RewriteH LCore` | :microphone: :speaker: |
 | `extract` | `TransformH LCoreTC String -> TransformH LCore String` | :microphone: :speaker: |
@@ -197,7 +197,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `case-reduce-unfold` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-split` | `OccurrenceName -> RewriteH LCore` | :microphone: :speaker: |
 | `case-split` | `CoreString -> RewriteH LCore` | :microphone: :speaker: |
-| `case-split-inline` | `OccurrenceName -> RewriteH LCore` | :microphone: :speaker: |
+| `case-split-inline` | `OccurrenceName -> RewriteH LCore` | :white_check_mark: |
 | `case-split-inline` | `CoreString -> RewriteH LCore` | :microphone: :speaker: |
 | `case-intro-seq` | `String -> RewriteH LCore` | :microphone: :speaker: |
 | `case-elim-seq` | `RewriteH LCore` | :microphone: :speaker: |
@@ -205,9 +205,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `case-inline-scrutinee` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-merge-alts` | `RewriteH LCore` | :microphone: :speaker: |
 | `case-merge-alts-with-binder` | `RewriteH LCore` | :microphone: :speaker: |
-| `case-elim` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-elim` | `RewriteH LCore` | :white_check_mark: |
 | `case-elim-inline-scrutinee` | `RewriteH LCore` | :microphone: :speaker: |
-| `case-elim-merge-alts` | `RewriteH LCore` | :microphone: :speaker: |
+| `case-elim-merge-alts` | `RewriteH LCore` | :white_check_mark: |
 | `case-fold-binder` | `RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Local.Cast`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Local-Cast.html)
@@ -226,12 +226,12 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `let-subst` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-subst` | `RewriteH LCore` | :white_check_mark: |
 | `let-subst-safe` | `RewriteH LCore` | :microphone: :speaker: |
 | `let-nonrec-subst-safe` | `RewriteH LCore` | :microphone: :speaker: |
-| `let-intro` | `String -> RewriteH LCore` | :microphone: :speaker: |
+| `let-intro` | `String -> RewriteH LCore` | :white_check_mark: |
 | `let-intro-unfolding` | `HermitName -> RewriteH LCore` | :microphone: :speaker: |
-| `let-elim` | `RewriteH LCore` | :microphone: :speaker: |
+| `let-elim` | `RewriteH LCore` | :white_check_mark: |
 | `let-float-app` | `RewriteH LCore` | :microphone: :speaker: |
 | `let-float-arg` | `RewriteH LCore` | :microphone: :speaker: |
 | `let-float-lam` | `RewriteH LCore` | :microphone: :speaker: |
@@ -247,8 +247,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `let-float-in-app` | `RewriteH LCore` | :microphone: :speaker: |
 | `let-float-in-case` | `RewriteH LCore` | :microphone: :speaker: |
 | `let-float-in-lam` | `RewriteH LCore` | :microphone: :speaker: |
-| `reorder-lets` | `[String] -> RewriteH LCore` | :microphone: :speaker: |
-| `let-tuple` | `String -> RewriteH LCore` | :microphone: :speaker: |
+| `reorder-lets` | `[String] -> RewriteH LCore` | :white_check_mark: |
+| `let-tuple` | `String -> RewriteH LCore` | :white_check_mark: |
 | `prog-bind-elim` | `RewriteH LCore` | :microphone: :speaker: |
 | `prog-bind-nonrec-elim` | `RewriteH LCore` | :microphone: :speaker: |
 | `prog-bind-rec-elim` | `RewriteH LCore` | :microphone: :speaker: |
@@ -258,13 +258,13 @@ HERMIT Type | HERMIT-shell Type | Notes
 | Name | Type | Done |
 |------|-----:|------|
 | `beta-reduce` | `RewriteH LCore` | :microphone: :speaker: |
-| `beta-expand` | `RewriteH LCore` | :microphone: :speaker: |
+| `beta-expand` | `RewriteH LCore` | :white_check_mark: |
 | `eta-reduce` | `RewriteH LCore` | :microphone: :speaker: |
-| `eta-expand` | `String -> RewriteH LCore` | :microphone: :speaker: |
-| `flatten-module` | `RewriteH LCore` | :microphone: :speaker: |
+| `eta-expand` | `String -> RewriteH LCore` | :white_check_mark: |
+| `flatten-module` | `RewriteH LCore` | :white_check_mark: |
 | `flatten-program` | `RewriteH LCore` | :microphone: :speaker: |
-| `abstract` | `OccurrenceName -> RewriteH LCore` | :microphone: :speaker: |
-| `push` | `String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `abstract` | `OccurrenceName -> RewriteH LCore` | :white_check_mark: |
+| `push` | `String -> RewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `push-unsafe` | `String -> RewriteH LCore` | :microphone: :speaker: |
 
 ### [`HERMIT.Dictionary.Navigation.Crumbs`](https://hackage.haskell.org/package/hermit/docs/HERMIT-Dictionary-Navigation-Crumbs.html)
@@ -276,19 +276,19 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `prog-tail` | `Crumb` | :microphone: :speaker: |
 | `nonrec-rhs` | `Crumb` | :microphone: :speaker: |
 | `rec-def` | `Crumb` | :microphone: :speaker: |
-| `def-rhs` | `Crumb` | :microphone: :speaker: |
+| `def-rhs` | `Crumb` | :white_check_mark: |
 | `app-fun` | `Crumb` | :microphone: :speaker: |
-| `app-arg` | `Crumb` | :microphone: :speaker: |
-| `lam-body` | `Crumb` | :microphone: :speaker: |
+| `app-arg` | `Crumb` | :white_check_mark: |
+| `lam-body` | `Crumb` | :white_check_mark: |
 | `let-bind` | `Crumb` | :microphone: :speaker: |
-| `let-body` | `Crumb` | :microphone: :speaker: |
+| `let-body` | `Crumb` | :white_check_mark: |
 | `case-expr` | `Crumb` | :microphone: :speaker: |
 | `case-type` | `Crumb` | :microphone: :speaker: |
-| `case-alt` | `Int -> Crumb` | :microphone: :speaker: |
+| `case-alt` | `Int -> Crumb` | :white_check_mark: |
 | `cast-expr` | `Crumb` | :microphone: :speaker: |
 | `cast-co` | `Crumb` | :microphone: :speaker: |
 | `tick-expr` | `Crumb` | :microphone: :speaker: |
-| `alt-rhs` | `Crumb` | :microphone: :speaker: |
+| `alt-rhs` | `Crumb` | :white_check_mark: |
 | `type` | `Crumb` | :microphone: :speaker: |
 | `coercion` | `Crumb` | :microphone: :speaker: |
 | `appTy-fun` | `Crumb` | :microphone: :speaker: |
@@ -326,12 +326,12 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `rhs-of` | `RhsOfName -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
+| `rhs-of` | `RhsOfName -> TransformH LCoreTC LocalPathH` | :white_check_mark: |
 | `binding-group-of` | `String -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
 | `binding-of` | `BindingName -> TransformH LCoreTC LocalPathH` | :white_check_mark: |
 | `occurrence-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
 | `application-of` | `OccurrenceName -> TransformH LCoreTC LocalPathH` | :microphone: :speaker: |
-| `consider` | `Considerable -> TransformH LCore LocalPathH` | :microphone: :speaker: |
+| `consider` | `Considerable -> TransformH LCore LocalPathH` | :white_check_mark: |
 | `arg` | `Int -> TransformH LCore LocalPathH` | :microphone: :speaker: |
 | `lams-body` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
 | `lets-body` | `TransformH LCore LocalPathH` | :microphone: :speaker: |
@@ -403,9 +403,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `remember` | `LemmaName -> TransformH LCore ()` | :microphone: :speaker: |
-| `unfold-remembered` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
-| `fold-remembered` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
+| `remember` | `LemmaName -> TransformH LCore ()` | :white_check_mark: |
+| `unfold-remembered` | `LemmaName -> RewriteH LCore` | :white_check_mark: |
+| `fold-remembered` | `LemmaName -> RewriteH LCore` | :white_check_mark: |
 | `fold-any-remembered` | `RewriteH LCore` | :microphone: :speaker: |
 | `show-remembered` | `PrettyPrinter -> PrettyH LCore` | |
 
@@ -420,7 +420,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `unfold-rule` | `RuleName -> RewriteH LCore` | :microphone: :speaker: |
 | `unfold-rule-unsafe` | `RuleName -> RewriteH LCore` | :microphone: :speaker: |
 | `unfold-rules` | `[RuleName] -> RewriteH LCore` | :microphone: :speaker: |
-| `unfold-rules-unsafe` | `[RuleName] -> RewriteH LCore` | :microphone: :speaker: |
+| `unfold-rules-unsafe` | `[RuleName] -> RewriteH LCore` | :white_check_mark: |
 | `rule-to-lemma` | `PrettyPrinter -> RuleName -> TransformH LCore DocH` | |
 | `spec-constr` | `RewriteH LCore` | :microphone: :speaker: |
 | `specialise` | `RewriteH LCore` | :microphone: :speaker: |
@@ -437,7 +437,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `undefined-app` | `RewriteH LCore` | :microphone: :speaker: |
 | `undefined-lam` | `RewriteH LCore` | :microphone: :speaker: |
 | `undefined-let` | `RewriteH LCore` | :microphone: :speaker: |
-| `undefined-case` | `RewriteH LCore` | :microphone: :speaker: |
+| `undefined-case` | `RewriteH LCore` | :white_check_mark: |
 | `undefined-cast` | `RewriteH LCore` | :microphone: :speaker: |
 | `undefined-tick` | `RewriteH LCore` | :microphone: :speaker: |
 
@@ -447,7 +447,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 |------|-----:|------|
 | `beta-reduce-plus` | `RewriteH LCore` | :microphone: :speaker: |
 | `unfold` | `RewriteH LCore` | :microphone: :speaker: |
-| `unfold` | `OccurrenceName -> RewriteH LCore` | :microphone: :speaker: |
+| `unfold` | `OccurrenceName -> RewriteH LCore` | :white_check_mark: |
 | `unfold` | `[OccurrenceName] -> RewriteH LCore` | :microphone: :speaker: |
 | `unfold-saturated` | `RewriteH LCore` | :microphone: :speaker: |
 | `specialize` | `RewriteH LCore` | :microphone: :speaker: |
@@ -491,9 +491,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `ww-result-factorisation` | `String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
 | `ww-result-factorisation-unsafe` | `String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
 | `ww-split-static-arg-unsafe` | `Int -> [Int] -> String -> String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
-| `ww-result-split` | `String -> String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-split` | `String -> String -> RewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `ww-result-split-unsafe` | `String -> String -> RewriteH LCore` | :microphone: :speaker: |
-| `ww-result-split-static-arg` | `Int -> [Int] -> String -> String -> RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-split-static-arg` | `Int -> [Int] -> String -> String -> RewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `ww-result-split-static-arg-unsafe` | `Int -> [Int] -> String -> String -> RewriteH LCore` | :microphone: :speaker: |
 | `ww-result-assumption-A` | `String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
 | `ww-result-assumption-B` | `String -> String -> String -> RewriteH LCore -> BiRewriteH LCore` | :microphone: :speaker: |
@@ -503,10 +503,10 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `ww-result-assumption-C-unsafe` | `String -> String -> String -> BiRewriteH LCore` | :microphone: :speaker: |
 | `ww-result-AssA-to-AssB` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
 | `ww-result-AssB-to-AssC` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
-| `ww-result-AssA-to-AssC` | `RewriteH LCore -> RewriteH LCore` | :microphone: :speaker: |
+| `ww-result-AssA-to-AssC` | `RewriteH LCore -> RewriteH LCore` | :white_check_mark: |
 | `ww-result-generate-fusion` | `RewriteH LCore -> TransformH LCore ()` | :microphone: :speaker: |
 | `ww-result-generate-fusion-unsafe` | `TransformH LCore ()` | :microphone: :speaker: |
-| `ww-result-fusion` | `BiRewriteH LCore` | :microphone: :speaker: |
+| `ww-result-fusion` | `BiRewriteH LCore` | :white_check_mark: |
 
 ### [`HERMIT.PrettyPrinter.AST`](https://hackage.haskell.org/package/hermit/docs/HERMIT-PrettyPrinter-AST.html)
 
@@ -569,8 +569,8 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `set-pp-type` | `PpType -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-coercion` | `PpType -> ShellEffect` | :microphone: :speaker: |
 | `set-pp-uniques` | `Bool -> ShellEffect` | :microphone: :speaker: |
-| `{` | `KernelEffect` | :microphone: :speaker: |
-| `}` | `KernelEffect` | :microphone: :speaker: |
+| `{` | `KernelEffect` | :white_check_mark: |
+| `}` | `KernelEffect` | :white_check_mark: |
 | `load` | `String -> String -> ScriptEffect` | :microphone: :speaker: |
 | `load-and-run` | `String -> ScriptEffect` | :microphone: :speaker: |
 | `save` | `String -> ScriptEffect` | :microphone: :speaker: |
@@ -589,8 +589,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 
 | Name | Type | Done |
 |------|-----:|------|
-| `prove-lemma` | `LemmaName -> ShellEffect` | :microphone: :speaker: |
+| `prove-lemma` | `LemmaName -> ShellEffect` | :white_check_mark: |
 | `end-proof` | `ProofShellCommand` | :microphone: :speaker: |
 | `end-case` | `ProofShellCommand` | :microphone: :speaker: |
-| `assume` | `ProofShellCommand` | :microphone: :speaker: |
- 
+| `assume` | `ProofShellCommand` | :white_check_mark: |
