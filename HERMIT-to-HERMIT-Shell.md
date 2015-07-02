@@ -375,7 +375,7 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `lemma-consequent-birewrite` | `LemmaName -> BiRewriteH LCore` | :microphone: :speaker: |
 | `lemma-lhs-intro` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
 | `lemma-rhs-intro` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
-| `inst-lemma` | `TransformH LCore ()` | :microphone: :speaker: |
+| `inst-lemma` | `LemmaName -> HermitName -> CoreString -> TransformH LCore ()` | :microphone: :speaker: |
 | `inst-dictionaries` | `RewriteH LCore` | :microphone: :speaker: |
 | `abstract-forall` | `String -> CoreString -> RewriteH LCore` | |
 | `abstract-forall` | `String -> RewriteH LCore -> RewriteH LCore` | |
