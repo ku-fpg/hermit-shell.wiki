@@ -365,9 +365,9 @@ HERMIT Type | HERMIT-shell Type | Notes
 | `merge-quantifiers` | `RewriteH LCore` | :microphone: :speaker: |
 | `float-left` | `RewriteH LCore` | :microphone: :speaker: |
 | `float-right` | `RewriteH LCore` | :microphone: :speaker: |
-| `conjunct` | `TransformH LCore ()` | :microphone: :speaker: |
-| `disjunct` | `TransformH LCore ()` | :microphone: :speaker: |
-| `imply` | `TransformH LCore ()` | :microphone: :speaker: |
+| `conjunct` | `LemmaName -> LemmaName -> LemmaName -> Transform LCore ()` | :microphone: :speaker: |
+| `disjunct` | `LemmaName -> LemmaName -> LemmaName -> Transform LCore ()` | :microphone: :speaker: |
+| `imply` | `LemmaName -> LemmaName -> LemmaName -> Transform LCore ()` | :microphone: :speaker: |
 | `lemma-birewrite` | `LemmaName -> BiRewriteH LCore` |  :microphone: :speaker: |
 | `lemma-forward` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
 | `lemma-backward` | `LemmaName -> RewriteH LCore` | :microphone: :speaker: |
