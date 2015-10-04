@@ -24,6 +24,9 @@ Example:
 
 `LocalPath` is a list of `Crumb`s. Like a path in unix, it can contain nonsense.
 
+## Considerable
+
+`Considerable` is a context-specific mechanism for generating a `LocalPath`.
 
 
 
