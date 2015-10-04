@@ -71,4 +71,32 @@ Design -- should we add `Up` to the Crumbs? This is the same as `..` in UNIX. Or
 [AJG - down I think]
 
 
+Design:
+
+    rhsOf :: Name -> Shell ()
+
+    scope (rhsOf "x") $ do
+      ....
+
+Is we allow `instance Path (Shell ())` this would work.
+
+Alt Design:
+
+    rhsOf :: Name -> Transformation c LocalPath
+
+And we do not support `rhsOf` at the shell level, without using:
+
+    go $ rhsOf "x"
+
+OR
+   
+   goto $ rhsOf "x"
+
+     
+
+
+
+
+
+
     
