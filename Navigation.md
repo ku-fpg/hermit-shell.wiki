@@ -16,10 +16,6 @@ Type           | Purpose
     appFun :: Crumb
     sendCrumb :: Crumb -> Shell () -- TODO: rename as followCrumb.
 
-    -- Proposal, smart follow
-    follow    :: Path p => p -> Shell ()
-    instance Path Crumb 
-    instance Path LocalPath
 
 Example:
 
@@ -39,6 +35,35 @@ Concepts:
 
 `Considerable` is a context-specific mechanism for generating a `LocalPath`.
 
+## Scoping an Navigation
+
+We have combinators for getting into a context, and staying there
+
+   pathR :: [Crumb] -> Rewrite a -> Rewrite a
+   pathRs :: [Crumb] -> [Rewrite a] -> Rewrite a
+   pathS :: [Crumb] -> Shell () -> Shell ()
+
+We also have raw scoping
+
+    scope :: Shell () -> Shell ()
+
+------------
+
+## Proposal for design
+
+Two combinators, scope and follow.
+
+    scope     :: Path p => p -> m a -> m a       -- scoping with path
+    go        :: Path p => p -> Shell ()         -- an effect
+    look      :: Shell [Crumb]                   -- where can you do
+    getPath   :: Crumb -> Transform c LocalPath  -- Access a path
 
 
+    instance Path Crumb 
+    instance Path LocalPath
+    instance Path [Crumb]
+    instance Path (Transformation c LocalPath)
+    instance Path (more complex things) -- TODO
 
+
+    
