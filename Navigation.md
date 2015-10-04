@@ -2,9 +2,19 @@ Navigation is how you get around the abstract syntax tree. Navigation is the ana
 
 ### Data Types
 
-Type     | Purpose | Example
----------|---------|----------
-`Crumb`  | Single-level decent into the AST | `sendCrumb appFun` 
+Type           | Purpose 
+---------------|---------
+`Crumb`        | Single-level decent into the AST 
+`LocalPath`    | Opaque list of Crumbs; a path from where you are 
+`GlobalPath`   | Opaque list of Crumbs; a path from the root
+`Considerable` | Language constructs that can be zoomed to
 
+#### Crumb
 
+    appFun :: Crumb
+    sendCrumb :: Crumb -> Shell ()
+
+Example:
+
+    sendCrumb appFun
 
