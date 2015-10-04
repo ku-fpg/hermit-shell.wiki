@@ -1,4 +1,4 @@
-Navigation is how you get around the abstract syntax tree. Navigation is the analog of changing directory at a unix prompt.
+Navigation is how you get around the abstract syntax tree. Navigation is the analog of changing directory at a unix prompt. Related to lenses. Mutter Mutter.
 
 ### Data Types
 
@@ -90,7 +90,7 @@ And we do not support `rhsOf` at the shell level, without using:
 
 OR
    
-   goto $ rhsOf "x"
+    goto $ rhsOf "x"
 
      
 
