@@ -2,8 +2,9 @@ Navigation is how you get around the abstract syntax tree. Navigation is the ana
 
 ### Data Types
 
-Type     | Purpose
----------|------
-`Crumb`  | Single-level decent into the AST
+Type     | Purpose | Example
+---------|---------|----------
+`Crumb`  | Single-level decent into the AST | `sendCrumb appFun` 
+
 
 
