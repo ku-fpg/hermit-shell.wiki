@@ -16,9 +16,20 @@ Type           | Purpose
     appFun :: Crumb
     sendCrumb :: Crumb -> Shell () -- TODO: rename as followCrumb.
 
+    -- Proposal, smart follow
+    follow    :: Path p => p -> Shell ()
+    instance Path Crumb 
+    instance Path LocalPath
+
 Example:
 
     sendCrumb appFun
+
+Concepts:
+
+   -- HERMIT
+   (@@) :: Context -> Crumb -> Context
+
 
 ## LocalPath
 
