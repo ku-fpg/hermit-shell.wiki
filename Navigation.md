@@ -37,11 +37,11 @@ Concepts:
 
 ## Scoping an Navigation
 
-We have combinators for getting into a context, and staying there
+We already have combinators for getting into a context, and staying there
 
-   pathR :: [Crumb] -> Rewrite a -> Rewrite a
-   pathRs :: [Crumb] -> [Rewrite a] -> Rewrite a
-   pathS :: [Crumb] -> Shell () -> Shell ()
+    pathR :: [Crumb] -> Rewrite a -> Rewrite a
+    pathRs :: [Crumb] -> [Rewrite a] -> Rewrite a
+    pathS :: [Crumb] -> Shell () -> Shell ()
 
 We also have raw scoping
 
@@ -55,15 +55,20 @@ Two combinators, scope and follow.
 
     scope     :: Path p => p -> m a -> m a       -- scoping with path
     go        :: Path p => p -> Shell ()         -- an effect
-    look      :: Shell [Crumb]                   -- where can you do
+    look      :: Shell [Crumb]                   -- where can you go?
     getPath   :: Crumb -> Transform c LocalPath  -- Access a path
 
+    scope_    = scope ()
 
+    instance Path ()
     instance Path Crumb 
     instance Path LocalPath
     instance Path [Crumb]
     instance Path (Transformation c LocalPath)
     instance Path (more complex things) -- TODO
+
+Design -- should we add `Up` to the Crumbs? This is the same as `..` in UNIX. Or do paths only ever go down?
+[AJG - down I think]
 
 
     
