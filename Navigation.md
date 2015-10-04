@@ -9,6 +9,8 @@ Type           | Purpose
 `GlobalPath`   | Opaque list of Crumbs; a path from the root
 `Considerable` | Language constructs that can be zoomed to
 
+`Crumb`, `LocalPath`, and `GlobalPath` are all concepts from KURE. The specifics of `Crumb`, and `Considerable`, are from HERMIT.
+
 #### Crumb
 
     appFun :: Crumb
