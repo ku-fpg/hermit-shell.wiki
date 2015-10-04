@@ -14,9 +14,17 @@ Type           | Purpose
 #### Crumb
 
     appFun :: Crumb
-    sendCrumb :: Crumb -> Shell ()
+    sendCrumb :: Crumb -> Shell () -- TODO: rename as followCrumb.
 
 Example:
 
     sendCrumb appFun
+
+## LocalPath
+
+`LocalPath` is a list of `Crumb`s. Like a path in unix, it can contain nonsense.
+
+
+
+
 
