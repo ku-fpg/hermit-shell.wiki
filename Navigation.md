@@ -67,10 +67,6 @@ Two combinators, scope and follow.
     instance Path (Transformation c LocalPath)
     instance Path (more complex things) -- TODO
 
-Design -- should we add `Up` to the Crumbs? This is the same as `..` in UNIX. Or do paths only ever go down?
-[AJG - down I think]
-
-
 Design:
 
     rhsOf :: Name -> Shell ()
